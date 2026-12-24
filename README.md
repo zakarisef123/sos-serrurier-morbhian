@@ -1,6 +1,6 @@
 # SOS Serrurier Morbihan
 
-Site statique (HTML, CSS, JS, sans dépendance) : 7 prestations, 249 communes, 6 secteurs, carte interactive, guides, FAQ.
+Site statique (HTML, CSS, JS, sans dépendance) : 10 prestations, 249 communes, 6 secteurs, carte interactive, guides, FAQ.
 
 ## Modifier le site
 

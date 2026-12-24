@@ -194,7 +194,7 @@ def b_gestes(h2="Que se passe-t-il chez vous ?", tout=False):
 <div class="gestes__g" data-gestes><div class="gestes__o" role="tablist" aria-label="Situations" aria-orientation="vertical">{onglets}</div><div class="gestes__p">{pans}</div></div>
 </div></section>"""
 
-def b_services(h2="Nos sept prestations", p="", commune=""):
+def b_services(h2="Nos dix prestations", p="", commune=""):
     q = f"?commune={quote(commune)}" if commune else ""
     lignes = "".join(f"""<li><a href="/{s['slug']}/{q}"><span class="ligne__i">{img(s['photo'], "", "96px")}</span><span class="ligne__t"><b>{E(s['nom'])}</b><span>{E(s['ligne'])}</span></span>{f'<span class="ligne__p">{prix(s["slug"])}</span>' if AVEC_PRIX else ""}{ico("arrow-right")}</a></li>""" for s in SERVICES)
     vues = "".join(f'<div{" class=on" if i == 0 else ""}>{img(s["photo"], s["alt"], "(min-width:1100px) 420px, 1px")}</div>' for i, s in enumerate(SERVICES))
@@ -207,20 +207,21 @@ def b_services_detail():
 <div class="metier__t"><p class="metier__p"><b>{prix(s['slug'], True)}</b><span>{E(PRIX[s['slug']][1])}</span></p><h3><a href="/{s['slug']}/">{E(s['nom'])}</a></h3><p>{E(s['lead'])}</p>{ul(s['fait'])}
 <div class="actions">{appel()}{whatsapp(service=s['nom'])}{devis("Devis gratuit", service=s['slug'])}{lien(f"/{s['slug']}/", "Tout le détail")}</div></div></article>""" for s in SERVICES)
     sauts = "".join(f'<a href="#m-{s["slug"]}">{E(s["court"])}</a>' for s in SERVICES)
-    return f"""<section class="bloc" id="prestations"><div class="cadre">{titre("Nos prestations en détail", "De la porte claquée à la porte blindée, du volet au portail. Le prix est écrit sur un devis gratuit, avant de commencer.")}
+    return f"""<section class="bloc" id="prestations"><div class="cadre">{titre("Nos prestations en détail", "De la porte claquée à la porte blindée, du verrou au coffre-fort. Le prix est écrit sur un devis gratuit, avant de commencer.")}
 <nav class="sauts" aria-label="Aller à une prestation">{sauts}</nav><div class="metiers">{blocs}</div><p class="note">{E(PRIX_NOTE)} <a href="/tarifs/">Comprendre le prix</a></p></div></section>"""
 
 URGENCES = [("Porte claquée", "Cherchez une autre entrée et un double chez un proche. Ne forcez pas la porte.", "ouverture-de-porte"),
             ("Porte forcée", "Appelez le 17, ne touchez à rien et photographiez les dégâts.", "apres-effraction"),
-            ("Clé cassée ou bloquée", "Gardez l'autre moitié de la clé et n'essayez pas de la coller.", "serrure-bloquee"),
-            ("Rideau ou volet coincé", "Coupez le moteur au tableau et ne passez pas dessous.", "volet-roulant-rideau-metallique")]
+            ("Clé cassée ou bloquée", "Gardez l'autre moitié de la clé et n'essayez pas de la coller.", "ouverture-de-porte"),
+            ("Rideau métallique bloqué", "Coupez le moteur au tableau et ne passez pas dessous.", "rideau-metallique")]
 def b_urgence():
     cas = "".join(f'<li><h3><a href="/{u}/">{E(n)}</a></h3><p>{E(g)}</p></li>' for n, g, u in URGENCES)
     return f"""<section class="urgence" aria-labelledby="urg"><div class="cadre"><div class="urgence__t"><div><h2 id="urg">Une urgence serrurerie ?</h2><p>Faites le premier geste, puis appelez. Si quelqu'un est en danger à l'intérieur, composez d'abord le 18.</p></div>
 <div class="actions">{appel(cls="btn btn--blanc")}{whatsapp(cls="btn btn--blanc")}</div></div><ul class="urgence__c">{cas}</ul><p class="urgence__l"><a href="/urgence-serrurier/">Tous les premiers gestes, cas par cas</a></p></div></section>"""
 
-CHOIX = [("ouverture-de-porte", "Je suis à la porte"), ("changement-de-serrure", "Changer une serrure"), ("serrure-bloquee", "Clé cassée ou bloquée"), ("apres-effraction", "Une effraction"),
-         ("porte-blindee", "Renforcer ma porte"), ("volet-roulant-rideau-metallique", "Un volet ou un rideau"), ("porte-de-garage-portail", "Garage ou portail"), ("urgence-serrurier", "Je ne sais pas")]
+CHOIX = [("ouverture-de-porte", "Je suis à la porte"), ("changement-de-serrure", "Serrure à réparer ou changer"), ("cylindre-barillet", "Clés perdues ou volées"), ("apres-effraction", "Une effraction"),
+         ("blindage-de-porte", "Renforcer ma porte"), ("porte-blindee", "Une porte blindée neuve"), ("verrous-et-renforts", "Ajouter un verrou"), ("rideau-metallique", "Un rideau métallique"),
+         ("coffre-fort", "Un coffre-fort"), ("controle-acces", "Code, badge ou serrure connectée"), ("urgence-serrurier", "Je ne sais pas")]
 def b_guide():
     opts = "".join(f'<option value="{v}">{E(n)}</option>' for v, n in CHOIX)
     return f"""<form class="guide" data-guide action="/prestations/" aria-label="Trouver la bonne page">
@@ -344,7 +345,7 @@ def accueil():
   <ul class="hero__f"><li>Prix écrit avant travaux</li><li>Garantie décennale</li></ul></div></section>
 <div class="cadre">{b_guide()}</div>""" + b_urgence() + b_services_detail() + b_etapes() + b_confiance() + b_assureurs() + b_carte() + f"""<section class="paysage">{VUE}<div class="cadre texte2">
 {titre("Un métier, un département, un numéro")}
-<div class="prose"><p>{MARQUE} intervient dans tout le Morbihan : ouverture de porte, serrures et cylindres, réparation après effraction, portes blindées, volets, rideaux et portes de garage.</p>
+<div class="prose"><p>{MARQUE} intervient dans tout le Morbihan : ouverture de porte, serrures et cylindres, dépannage après effraction, blindage, verrous, rideaux métalliques, coffres-forts et contrôle d'accès.</p>
 <p>Le Morbihan a ses particularités, et les portes aussi. Le sel attaque les cylindres du littoral. Les maisons de vacances restent fermées des mois et leurs serrures durcissent. Lorient a ses immeubles de la reconstruction, Vannes ses maisons à pans de bois, les campagnes leurs longères aux portes multiples. On n'ouvre pas une vieille porte en chêne comme une porte de pavillon.</p>
 <p>Ce qui ne change pas, c'est la manière de travailler. Nous regardons, nous expliquons, nous écrivons un prix, et vous décidez.</p>{lien("/notre-entreprise/", "Découvrir l'entreprise")}</div></div></section>""" + b_faq(q) + b_form()
     page("/", f"Serrurier dans le Morbihan, 7j/7 : Vannes, Lorient | {MARQUE}", "Porte claquée, serrure, effraction, porte blindée : un serrurier dans tout le Morbihan, 7 jours sur 7. Devis gratuit, prix annoncé avant les travaux.", corps, ld=[{"@type": "WebSite", "@id": SITE + "/#site", "name": MARQUE, "inLanguage": "fr-FR", "publisher": {"@id": SITE + "/#entreprise"}, **({"url": SITE + "/"} if SITE else {})}, ld_entreprise(), ld_faq(q)])
@@ -353,7 +354,7 @@ def urgence():
     fil = [("Urgence serrurerie", "/urgence-serrurier/")]
     q = FAQ[1][1] + [FAQ[0][1][2]]
     corps = entete("Serrurier en urgence dans le Morbihan", "Porte claquée, clé cassée ou porte forcée : appelez. Nous vous guidons au téléphone et vous donnons un délai que nous pouvons tenir.", fil,
-        f'<div class="entete__i">{img("porte-blanche", SVC["changement-de-serrure"]["alt2"], "(min-width:900px) 45vw, 100vw", True)}</div>', appel() + whatsapp() + '<a class="btn btn--clair" href="#gestes">Voir les premiers gestes</a>') + b_gestes("Les premiers gestes, selon la situation") + f"""
+        f'<div class="entete__i">{img("porte-blanche", SVC["porte-blindee"]["alt2"], "(min-width:900px) 45vw, 100vw", True)}</div>', appel() + whatsapp() + '<a class="btn btn--clair" href="#gestes">Voir les premiers gestes</a>') + b_gestes("Les premiers gestes, selon la situation") + f"""
 <section class="bloc doux"><div class="cadre texte2">{titre("Urgence ne veut pas dire prix abusif")}<div class="prose"><p>On est dehors, il fait nuit, et certains dépanneurs en profitent. Nos règles sont les mêmes à 14 heures et à 21 heures.</p>
 {ul(["Le prix est annoncé avant les travaux, avec le déplacement et l'éventuel supplément du soir ou du week-end.", "Vous recevez un devis écrit avant de commencer, quel que soit le montant. La loi l'exige, même en urgence.", "Nous ouvrons ou nous refermons. Le reste peut attendre un devis à tête reposée.", "Vous payez à la fin, contre une facture détaillée."])}
 {lien("/conseils/eviter-les-arnaques/", "Six réflexes contre les arnaques")}</div></div></section>""" + b_etapes("De votre appel à la facture") + b_carte("Vérifiez votre commune") + b_faq(q) + b_form("Ce n'est pas urgent ?")
@@ -362,8 +363,8 @@ def urgence():
 def prestations():
     fil = [("Prestations", "/prestations/")]
     corps = entete("Prestations de serrurerie dans le Morbihan", "De la porte claquée à la porte blindée. Choisissez votre sujet, ou décrivez le problème au téléphone : nous vous dirons de quoi il s'agit.", fil,
-        f'<div class="entete__i">{img("outils", "Un artisan tient une visseuse sans fil", "(min-width:900px) 45vw, 100vw", True)}</div>') + b_services("Choisissez votre besoin") + b_confiance() + b_etapes() + b_form()
-    page("/prestations/", f"Prestations de serrurerie dans le Morbihan | {MARQUE}", "Ouverture de porte, serrure, réparation après effraction, porte blindée, volet, rideau métallique et porte de garage dans tout le Morbihan.", corps, ld=[ld_entreprise()], fil=fil)
+        f'<div class="entete__i">{img("pose-serrure", "Un serrurier pose une serrure sur une porte en bois", "(min-width:900px) 45vw, 100vw", True)}</div>') + b_services("Choisissez votre besoin") + b_confiance() + b_etapes() + b_form()
+    page("/prestations/", f"Prestations de serrurerie dans le Morbihan | {MARQUE}", "Ouverture de porte, serrure, cylindre, blindage, porte blindée, effraction, verrou, rideau métallique et coffre-fort dans tout le Morbihan.", corps, ld=[ld_entreprise()], fil=fil)
 
 def service(s):
     sl = s["slug"]; fil = [("Prestations", "/prestations/"), (s["nom"], f"/{sl}/")]
@@ -411,7 +412,7 @@ def secteur(s):
     corps = entete(f"Serrurier : {s['nom']}", f"Dépannage et travaux de serrurerie dans {len(ici)} communes, dont {noms}.", fil, f'<div class="entete__c">{carte(secteur=s["id"], mini=True)}</div>') + f"""
 <section class="bloc"><div class="cadre texte2">{titre("Les portes du secteur")}<div class="prose">{"".join(f"<p>{E(x)}</p>" for x in s["texte"])}<h3>Ce que l'on y rencontre</h3>{ul(s["pannes"], i="wrench", cls="coches")}</div></div></section>
 <section class="bloc doux"><div class="cadre">{titre(f"Les {len(ici)} communes du secteur")}<div class="villes">{"".join(f'<a href="/serrurier/{c["slug"]}/">{E(c["nom"])}</a>' for c in ici)}</div></div></section>""" + b_services() + b_confiance() + b_form()
-    page(f"/zones-intervention/{s['slug']}/", f"Serrurier {s['nom']} | {MARQUE}", f"Serrurier 7j/7 pour {noms} et tout le secteur : porte claquée, serrure, effraction, volet. Devis gratuit.", corps, ld=[ld_entreprise(gros[0])], fil=fil, nav="/zones-intervention/")
+    page(f"/zones-intervention/{s['slug']}/", f"Serrurier {s['nom']} | {MARQUE}", f"Serrurier 7j/7 pour {noms} et tout le secteur : porte claquée, serrure, effraction, blindage. Devis gratuit.", corps, ld=[ld_entreprise(gros[0])], fil=fil, nav="/zones-intervention/")
 
 def commune(c):
     s = SEC[c["secteur"]]; n = c["nom"]; pole = BY[c["pole"]]
@@ -426,7 +427,7 @@ def commune(c):
          (f"Le déplacement {a_(n)} est-il facturé ?", "S'il y a des frais de déplacement, ils vous sont annoncés au téléphone et figurent dans le prix donné avant les travaux."),
          FAQ[0][1][1], FAQ[3][1][0]]
     corps = entete(f"Serrurier {a_(n)}", f"Porte claquée, clé cassée, serrure à changer ou porte forcée : nous intervenons {a_(n)} ({cp}), 7 jours sur 7, avec un prix annoncé avant les travaux.", fil,
-        f'<div class="entete__c">{carte(commune=c["slug"], mini=True)}</div>', appel() + whatsapp() + devis(commune=n)) + b_bref(f"Quel serrurier appeler {a_(n)} ?", f"{MARQUE} dépanne {a_(n)} ({cp}) 7 jours sur 7, au {TEL_AFFICHE}. Ouverture de porte, serrures, réparation après effraction, portes blindées, volets et portes de garage : le devis est gratuit et le prix est annoncé avant les travaux.", [("Commune", f"{n}, {cp}"), ("Joignable", "7 jours sur 7"), ("Devis", "Gratuit et écrit"), ("Ouverture de porte", prix("ouverture-de-porte", True) if AVEC_PRIX else "Prix annoncé avant")]) + f"""
+        f'<div class="entete__c">{carte(commune=c["slug"], mini=True)}</div>', appel() + whatsapp() + devis(commune=n)) + b_bref(f"Quel serrurier appeler {a_(n)} ?", f"{MARQUE} dépanne {a_(n)} ({cp}) 7 jours sur 7, au {TEL_AFFICHE}. Ouverture de porte, serrures, dépannage après effraction, blindage, rideaux métalliques et coffres-forts : le devis est gratuit et le prix est annoncé avant les travaux.", [("Commune", f"{n}, {cp}"), ("Joignable", "7 jours sur 7"), ("Devis", "Gratuit et écrit"), ("Ouverture de porte", prix("ouverture-de-porte", True) if AVEC_PRIX else "Prix annoncé avant")]) + f"""
 <section class="bloc"><div class="cadre texte2">{titre(f"Votre serrurier {a_(n)}")}<div class="prose"><p>{E(situ)}</p>{"".join(f"<p>{E(x)}</p>" for x in s["texte"])}<h3>Souvent rencontré dans le secteur {E(de_(s["court"]))}</h3>{ul(s["pannes"], i="wrench")}</div></div></section>""" \
         + b_gestes(f"Une urgence {a_(n)} ?") + b_services(f"Nos prestations {a_(n)}", commune=n) + b_confiance() + f"""
 <section class="bloc doux"><div class="cadre">{titre(f"Autour {de_(n)}")}<div class="villes">{"".join(f'<a href="/serrurier/{v["slug"]}/">{E(v["nom"])}</a>' for v in vois)}<a href="/zones-intervention/{s['slug']}/">Tout le secteur</a></div></div></section>""" + b_faq(q) + b_form(commune=n)
@@ -476,7 +477,7 @@ def simples():
 <h2>Assurance et médiation</h2><p>L'entreprise dispose d'une assurance décennale et d'une responsabilité civile professionnelle. L'attestation, avec le nom de l'assureur et la zone couverte, est remise sur demande et avant tous travaux.</p><p>[À COMPLÉTER : nom de l'assureur, médiateur de la consommation, numéro de TVA]</p>
 <h2>Hébergement</h2><p>Netlify, Inc., San Francisco, Californie, États-Unis (www.netlify.com).</p><h2>Données et images</h2><p>Voir la <a href="/confidentialite/">politique de confidentialité</a> et les <a href="/credits/">crédits</a>. Certaines photographies sont des illustrations.</p>""")
     legal("/confidentialite/", "Politique de confidentialité", "Vos données", f"""<p class="chapo">Ce site ne dépose aucun cookie et n'utilise aucun outil de mesure d'audience.</p><h2>Ce que nous recevons</h2><p>Quand vous envoyez le formulaire : votre nom, votre téléphone, votre e-mail, l'adresse et le type de logement, votre message et vos photos si vous en joignez. Ils servent à vous répondre et à préparer un devis. {SOCIETE or MARQUE} est responsable de ce traitement, fondé sur votre demande.</p><h2>Combien de temps</h2><p>Sans suite de votre part, votre demande est effacée au plus tard trois ans après le dernier échange. Les devis et factures sont gardés dix ans, comme la loi l'impose.</p><h2>Qui y a accès</h2><p>Notre équipe, et Netlify, qui héberge le site et achemine les formulaires. Vos données ne sont ni vendues ni louées.</p><h2>WhatsApp</h2><p>Le bouton WhatsApp ouvre une conversation avec nous dans cette application, éditée par WhatsApp Ireland Limited (groupe Meta), qui applique ses propres règles de confidentialité. Rien ne lui est transmis tant que vous ne cliquez pas.</p><h2>La carte</h2><p>Le bouton « Me localiser » demande votre position à votre navigateur, avec votre accord. Le calcul se fait sur votre appareil : la position n'est ni envoyée ni enregistrée.</p><h2>Vos droits</h2><p>Vous pouvez demander l'accès, la correction ou la suppression de vos données par le <a href="/contact/">formulaire de contact</a> ou au {TEL_AFFICHE}. Vous pouvez aussi saisir la CNIL (www.cnil.fr).</p>""")
-    legal("/credits/", "Crédits", "Crédits", "<p>Les vidéos de l'accueil et des étapes sont des montages de plans Pexels et Mixkit, sous les licences de ces deux sites, et de la photo des aiguilles de Port-Coton, animée par un léger zoom. Les photos proviennent de Pexels et d'Unsplash, sous leurs licences.</p><p>Ces images illustrent le métier : elles ne montrent ni nos serruriers ni nos chantiers.</p><p>" + ('Photo des <a href="https://commons.wikimedia.org/wiki/File:Aiguilles_de_Port_Coton_(5094657856).jpg">aiguilles de Port-Coton</a>, à Belle-Île-en-Mer : bjaglin, <a href="https://creativecommons.org/licenses/by/2.0/deed.fr">CC BY 2.0</a>, via Wikimedia Commons, recadrée.</p><p>' if "port-coton" in DIM else "") + "Contours des communes et populations : geo.api.gouv.fr, Licence Ouverte. Icônes : Lucide, licence ISC. Polices : Bricolage Grotesque et Instrument Sans, licence SIL Open Font.</p><p>Le logo WhatsApp et ceux des assureurs appartiennent à leurs propriétaires.</p>")
+    legal("/credits/", "Crédits", "Crédits", "<p>Les vidéos de l'accueil et des étapes sont des montages de plans Pexels et Mixkit, sous les licences de ces deux sites, et de la photo des aiguilles de Port-Coton, animée par un léger zoom. Les photos proviennent des autres sites de l'entreprise, de Pexels et d'Unsplash, sous leurs licences.</p><p>Ces images illustrent le métier : elles ne montrent ni nos serruriers ni nos chantiers.</p><p>" + ('Photo des <a href="https://commons.wikimedia.org/wiki/File:Aiguilles_de_Port_Coton_(5094657856).jpg">aiguilles de Port-Coton</a>, à Belle-Île-en-Mer : bjaglin, <a href="https://creativecommons.org/licenses/by/2.0/deed.fr">CC BY 2.0</a>, via Wikimedia Commons, recadrée.</p><p>' if "port-coton" in DIM else "") + "Contours des communes et populations : geo.api.gouv.fr, Licence Ouverte. Icônes : Lucide, licence ISC. Polices : Bricolage Grotesque et Instrument Sans, licence SIL Open Font.</p><p>Le logo WhatsApp et ceux des assureurs appartiennent à leurs propriétaires.</p>")
 
 ROBOTS_IA = ["Googlebot", "Google-Extended", "Bingbot", "Applebot", "Applebot-Extended", "OAI-SearchBot", "ChatGPT-User", "GPTBot", "ClaudeBot", "Claude-User", "Claude-SearchBot",
              "PerplexityBot", "Perplexity-User", "MistralAI-User", "DuckAssistBot", "meta-externalagent", "Amazonbot", "CCBot"]

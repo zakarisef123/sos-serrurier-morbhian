@@ -39,12 +39,15 @@ Jamais :
 | Prestation | Prix |
 | --- | --- |
 | Ouverture de porte | devis gratuit, selon la porte, claquée ou verrouillée |
-| Changement de serrure et de cylindre | devis gratuit, selon la serrure et le niveau de sécurité |
-| Serrure bloquée et clé cassée | devis gratuit, selon la pièce à réparer ou à changer |
-| Réparation après effraction | devis gratuit, selon l'état de la porte et du cadre |
-| Porte blindée et blindage | devis gratuit, après une visite et une prise de mesures |
-| Volets roulants et rideaux métalliques | devis gratuit, selon la panne et la taille du tablier |
-| Portes de garage et portails | devis gratuit, selon le mécanisme ou le moteur |
+| Changement et réparation de serrure | devis gratuit, selon la serrure et l'état de la porte |
+| Remplacement de cylindre (barillet) | devis gratuit, selon la gamme et la taille du cylindre |
+| Blindage de porte | devis gratuit, après une visite et une prise de mesures |
+| Porte blindée | devis gratuit, selon le modèle, les dimensions et la finition |
+| Dépannage après effraction | devis gratuit, selon l'état de la porte et du cadre |
+| Verrous et renforts de porte | devis gratuit, selon le matériel choisi |
+| Rideau métallique | devis gratuit, selon la panne et la taille du rideau |
+| Coffre-fort | devis gratuit, selon le modèle et la méthode d'ouverture |
+| Contrôle d'accès et serrure connectée | devis gratuit, selon le nombre de portes et d'utilisateurs |
 
 Le prix est donné par écrit avant de commencer, déplacement compris. Vous dites oui ou non.
 
@@ -112,7 +115,7 @@ Sac volé, trousseau égaré, double jamais rendu.
 
 ### Le rideau est bloqué
 
-Un volet ou un rideau de magasin qui ne monte ou ne descend plus.
+Un rideau de magasin ou de local qui ne monte ou ne descend plus.
 
 1. Coupez l'alimentation du moteur au tableau.
 2. Regardez si une lame est sortie de la glissière ou si quelque chose la coince.
@@ -120,15 +123,15 @@ Un volet ou un rideau de magasin qui ne monte ou ne descend plus.
 
 À éviter : Ne passez pas sous un rideau à moitié levé : il peut tomber.
 
-### Le garage ne s'ouvre plus
+### Le coffre ne s'ouvre plus
 
-La porte force, s'arrête en route ou reste muette.
+Code oublié, clé perdue ou clavier qui ne répond plus.
 
-1. Changez la pile de la télécommande et essayez le bouton mural.
-2. Regardez si la cellule est sale ou masquée.
-3. Tirez la poignée de débrayage du moteur pour ouvrir à la main.
+1. Changez les piles si le clavier est électronique.
+2. Cherchez la clé de secours et les papiers du coffre.
+3. Photographiez la porte et la serrure : le modèle décide de la méthode.
 
-À éviter : Ne touchez pas aux ressorts : ils sont tendus et peuvent blesser gravement.
+À éviter : N'essayez pas dix codes à la suite : le coffre peut se bloquer.
 
 ## Prestations
 
@@ -152,8 +155,8 @@ Une porte verrouillée est tenue par un ou plusieurs pênes. Selon la serrure, o
 - Porte claquée : La poignée extérieure ne commande pas l'ouverture.
 - Clé de l'autre côté : Un double refuse d'entrer parce que la clé est restée à l'intérieur.
 - Trousseau perdu : La porte est fermée à clé et personne n'a de double.
-- Poignée cassée : Elle tourne sans entraîner le pêne.
-- Local fermé : Cave, bureau, réserve ou boîte aux lettres.
+- Clé cassée : Le morceau se retire avec un crochet fin, sans démonter la porte.
+- Local fermé : Cave, garage, bureau ou boîte aux lettres.
 
 #### Méthode
 
@@ -184,38 +187,42 @@ Pas si elle est seulement claquée, dans la plupart des cas. Pour une porte verr
 
 Non, pas pour une porte claquée. Méfiez-vous d'un dépanneur qui veut changer une serrure qui fonctionne.
 
+#### Peut-on retirer une clé cassée soi-même ?
+
+Parfois, si un bout dépasse, avec une pince fine et bien droit. Si elle est au fond, chaque essai la pousse un peu plus loin.
+
 #### Un enfant est enfermé, qui appeler ?
 
 Les pompiers, au 18 ou au 112, si quelqu'un est en danger. C'est gratuit et plus rapide.
 
-### Changement de serrure et de cylindre
+### Changement et réparation de serrure
 
 Page : /changement-de-serrure/
-Prix : devis gratuit, selon la serrure et le niveau de sécurité
+Prix : devis gratuit, selon la serrure et l'état de la porte
 
-#### Faut-il changer toute la serrure ou seulement le cylindre ?
+#### Faut-il réparer ou changer une serrure ?
 
-Seulement le cylindre dans la plupart des cas : c'est lui qui reçoit la clé. Après une perte, un vol ou un déménagement, on le remplace et le reste de la serrure ne bouge pas. On change toute la serrure si le mécanisme est usé, cassé ou trop faible.
+On répare si la porte a bougé, si la serrure est encrassée ou si une petite pièce a cédé. On la change si le mécanisme est usé, forcé, introuvable en pièces, ou s'il ne ferme qu'en un seul point. Si seules les clés posent problème, changer le cylindre suffit.
 
-#### Le cylindre d'abord, la serrure si nécessaire
+#### La serrure n'est pas toujours coupable
 
-Le cylindre est la petite pièce où entre la clé. C'est lui qui décide qui peut ouvrir. Il tient par une seule vis et se change en gardant la serrure, la poignée et la porte. Après une perte de clés ou un emménagement, cela suffit presque toujours.
+Une porte en bois gonfle en hiver et se rétracte en été. Une charnière s'affaisse de quelques millimètres. Les pênes n'arrivent plus en face de leurs trous, et la clé doit forcer. On accuse la serrure, alors qu'il suffit parfois de régler la gâche.
 
-La serrure entière se remplace quand son mécanisme est cassé, quand les pênes ne sortent plus ou quand vous voulez passer d'un point de fermeture à trois ou cinq.
+Quand le mécanisme est vraiment usé, nous vous montrons pourquoi. Le remplacement est aussi l'occasion de passer d'un point de fermeture à trois ou cinq : en haut, au milieu et en bas.
 
-#### Quand faut-il changer ?
+#### Quand faut-il s'en occuper ?
 
-- Clés perdues ou volées : Surtout si votre adresse était dans le même sac.
-- Nouveau logement : Vous ne savez pas combien de doubles circulent.
-- Clé qui accroche : Il faut la remuer, la tirer un peu, recommencer.
-- Cylindre qui dépasse : Une pince peut l'attraper et le casser.
-- Clé facile à copier : Une clé plate simple se reproduit n'importe où.
+- Il faut remuer la clé : Elle entre, mais il faut chercher la bonne position.
+- Le dernier tour force : Les pênes touchent le bord de la gâche.
+- La clé tourne dans le vide : La pièce qui entraîne le pêne est cassée.
+- La serrure a été forcée : Même si elle ferme encore, elle est fragilisée.
+- Un seul point de fermeture : La porte se plie en haut et en bas sous la poussée.
 
 #### Méthode
 
-1. Regarder : Le type de serrure, l'épaisseur de la porte, l'état du cadre et de la gâche.
-2. Mesurer : Le cylindre se mesure de chaque côté de sa vis. Un modèle trop long dépasse et se casse.
-3. Proposer : Deux ou trois niveaux de sécurité, avec le prix de chacun.
+1. Essayer : Porte ouverte, puis porte fermée. Si tout va bien porte ouverte, la serrure est hors de cause.
+2. Regarder : L'épaisseur de la porte, l'état du cadre et de la gâche.
+3. Proposer : Une réparation, ou deux ou trois modèles, avec le prix de chacun.
 4. Poser : La serrure est fixée, la gâche réglée, la porte ajustée si elle frotte.
 5. Remettre les clés : Vous les comptez et vous les essayez, porte ouverte puis porte fermée.
 
@@ -225,16 +232,16 @@ A2P est une certification française délivrée par un laboratoire, le CNPP. Ell
 
 Certains contrats d'assurance demandent un modèle précis. Lisez le vôtre avant de choisir, ou envoyez-nous la phrase : nous vous dirons ce qu'elle veut dire et ce qui convient à votre porte.
 
-#### Pour choisir sans se tromper
+#### L'entretien en deux minutes
 
-- Une clé avec carte de propriété ne se copie que sur présentation de la carte.
-- Le cylindre ne doit presque pas dépasser de la plaque.
+- Pulvérisez un lubrifiant sec dans la serrure une ou deux fois par an, surtout près de la mer.
+- N'utilisez ni huile de cuisine ni graisse épaisse : elles collent la poussière.
+- Resserrez les vis des charnières une fois par an.
 - Une très bonne serrure sur une porte creuse ne sert pas à grand-chose.
-- Plusieurs portes peuvent s'ouvrir avec la même clé : demandez des cylindres identiques.
 
-#### Je suis locataire, puis-je changer la serrure ?
+#### Ma serrure est grippée, faut-il la changer ?
 
-Oui, vous pouvez changer le cylindre de votre logement. Gardez l'ancien : vous le remettrez en partant, ou vous laisserez les nouvelles clés au propriétaire.
+Pas forcément. Un nettoyage et un lubrifiant adapté suffisent parfois. Si elle recommence, le mécanisme est usé et le remplacement est plus sûr.
 
 #### Qui paie, le locataire ou le propriétaire ?
 
@@ -244,63 +251,175 @@ Le graissage, les petites pièces et les clés perdues sont en général à la c
 
 Oui. Envoyez-nous la référence et les mesures avant, pour éviter un modèle qui ne va pas sur votre porte.
 
-### Serrure bloquée et clé cassée
+### Remplacement de cylindre (barillet)
 
-Page : /serrure-bloquee/
-Prix : devis gratuit, selon la pièce à réparer ou à changer
+Page : /cylindre-barillet/
+Prix : devis gratuit, selon la gamme et la taille du cylindre
 
-#### Pourquoi ma clé ne tourne plus dans la serrure ?
+#### Faut-il changer toute la serrure après une perte de clés ?
 
-Trois causes reviennent souvent : une clé usée, un cylindre encrassé ou une porte qui a bougé et appuie sur les pênes. Essayez le double, puis tirez la porte vers vous en tournant. Si elle s'ouvre, ne la refermez pas à clé et faites vérifier la serrure.
+Non. Changer le cylindre suffit : les anciennes clés n'ouvrent plus, et le reste de la serrure reste en place. C'est rapide sur une serrure en bon état. On remplace la serrure entière seulement si elle est usée, forcée ou trop faible.
 
-#### La serrure n'est pas toujours coupable
+#### Une petite pièce qui décide qui entre
 
-Une porte en bois gonfle en hiver et se rétracte en été. Une maison bouge, une charnière s'affaisse de quelques millimètres. Les pênes n'arrivent plus en face de leurs trous, et la clé doit forcer. On accuse la serrure, alors qu'il suffit parfois de régler la gâche ou de reprendre une charnière.
+Le cylindre, ou barillet, est la pièce où l'on glisse la clé. Il tient par une seule vis et se change sans toucher à la porte ni à la poignée. Dès qu'il est remplacé, toutes les anciennes clés deviennent inutiles.
 
-Quand le mécanisme est vraiment en cause, il y a presque toujours eu des avertissements : une clé qu'il faut remuer, un tour qui accroche. Agir à ce moment-là évite de se retrouver dehors.
+C'est aussi la pièce qu'un cambrioleur attaque en premier : il la casse, la perce ou l'arrache. Un cylindre trop long, qui dépasse de la plaque, lui facilite le travail.
 
-#### Les signes à surveiller
+#### Quand faut-il le changer ?
 
-- Il faut remuer la clé : Elle entre, mais il faut chercher la bonne position.
-- Le dernier tour force : Les pênes touchent le bord de la gâche.
-- La clé tourne dans le vide : La pièce qui entraîne le pêne est cassée.
-- La porte frotte : En bas ou en haut, surtout par temps humide.
-- La poignée retombe : Son ressort ne la remonte plus.
+- Clés perdues ou volées : Surtout si votre adresse était dans le même sac.
+- Nouveau logement : Vous ne savez pas combien de doubles circulent.
+- Clés jamais rendues : Ancien locataire, employé, séparation.
+- Cylindre qui dépasse : Une pince peut l'attraper et le casser.
+- Clé qui accroche : Le sel et l'humidité ont attaqué le mécanisme.
 
 #### Méthode
 
-1. Écouter : Depuis quand, par quel temps, avec quelle clé ? Vos réponses orientent la recherche.
-2. Essayer : Porte ouverte, puis porte fermée. Si tout va bien porte ouverte, la serrure est hors de cause.
-3. Extraire : Un morceau de clé se retire avec un crochet fin, sans démonter la porte.
-4. Réparer : Réglage, nettoyage, pièce changée. Le remplacement complet vient en dernier.
-5. Refaire une clé : Une clé usée se refait d'après son code ou un double en bon état, pas d'après elle-même.
+1. Mesurer : Des deux côtés de la vis, au millimètre. Un modèle trop long dépasse et se casse.
+2. Comparer : Standard, haute sécurité, débrayable, à bouton : nous expliquons ce que chacun change.
+3. Annoncer : Le prix est écrit pour chaque gamme. Vous choisissez.
+4. Remplacer : L'ancien cylindre sort, le nouveau prend sa place, la serrure ne bouge pas.
+5. Remettre les clés : Vous les comptez. Avec un modèle protégé, vous recevez aussi la carte de propriété.
 
-#### Le sel et l'humidité, ennemis des serrures du littoral
+#### Standard ou haute sécurité ?
 
-Dans le Morbihan, une serrure posée face à la mer vieillit plus vite. Le sel se dépose dans le cylindre, l'humidité le fige, et la clé accroche dès le premier hiver.
+Un cylindre haute sécurité résiste au crochetage, au perçage et à la casse. Ses clés ne se copient que sur présentation de la carte de propriété. C'est notre conseil le plus fréquent pour une porte d'entrée.
 
-Un lubrifiant sec, au graphite ou au téflon, une ou deux fois par an change beaucoup de choses. Pour les portes les plus exposées, il existe des cylindres et des garnitures en inox.
+Un cylindre standard suffit souvent pour une cave ou une porte intérieure. Face à la mer, demandez un modèle qui supporte la corrosion : le sel use les cylindres ordinaires avant l'heure.
 
-#### L'entretien en deux minutes
+#### Pour choisir sans se tromper
 
-- Pulvérisez un lubrifiant sec dans le cylindre, puis faites jouer la clé.
-- N'utilisez ni huile de cuisine ni graisse épaisse : elles collent la poussière.
-- Resserrez les vis des charnières une fois par an.
-- Remplacez une clé tordue avant qu'elle casse.
+- Un cylindre débrayable s'ouvre même si une clé est restée de l'autre côté.
+- Rangez la carte de propriété ailleurs que sur le trousseau.
+- Il doit affleurer la plaque, ou dépasser de deux ou trois millimètres au plus.
+- Notez combien de doubles existent, et chez qui.
 
-#### Peut-on retirer une clé cassée soi-même ?
+#### Je suis locataire, puis-je changer le cylindre ?
 
-Parfois, si un bout dépasse, avec une pince fine et bien droit. Si elle est au fond, chaque essai la pousse un peu plus loin.
+Oui. Gardez l'ancien : vous le remettrez en partant, ou vous laisserez les nouvelles clés au propriétaire.
 
-#### Faut-il changer la serrure après une clé cassée ?
+#### Une seule clé pour la maison et le garage, est-ce possible ?
 
-Pas forcément. Une fois le morceau sorti, si le cylindre tourne bien avec un double, il peut rester.
+Oui, avec des cylindres commandés pour s'ouvrir avec la même clé. Demandez-le avant la commande : cela ne se fait pas après coup sur tous les modèles.
 
-#### Réparez-vous les serrures anciennes ?
+#### Qu'est-ce que la carte de propriété ?
 
-Oui, quand le mécanisme s'y prête. Sur une belle porte, nous préférons remettre en état et ajouter un verrou discret.
+Une carte remise avec certains cylindres. Sans elle, personne ne peut faire reproduire vos clés, pas même un proche.
 
-### Réparation après effraction
+### Blindage de porte
+
+Page : /blindage-de-porte/
+Prix : devis gratuit, après une visite et une prise de mesures
+
+#### Peut-on blinder sa porte sans la changer ?
+
+Oui, si la porte et son cadre sont sains. On fixe une tôle d'acier, des cornières qui empêchent de glisser un levier, une serrure à plusieurs points et des charnières renforcées. La porte garde son aspect côté rue ou côté palier.
+
+#### Une porte vaut ce que vaut son cadre
+
+Un cambrioleur cherche rarement à crocheter une serrure. Il pousse, il écarte, il glisse un levier entre la porte et le mur. Le blindage répond à cela : l'acier empêche la porte de se fendre, les cornières ferment l'espace où passerait un pied-de-biche.
+
+Encore faut-il une bonne base. Une vieille porte en chêne du centre de Vannes se blinde très bien. Une porte creuse, voilée ou posée dans un cadre fatigué mérite plutôt un bloc-porte complet, et nous vous le disons.
+
+#### De quoi se compose un blindage
+
+- Tôle d'acier : Elle se fixe sur la face intérieure, plus rarement sur les deux.
+- Cornières anti-pince : Des profils qui ferment le jour entre la porte et le cadre.
+- Serrure à plusieurs points : La porte tient en haut, au milieu et en bas.
+- Pions côté charnières : Ils empêchent de soulever la porte hors de ses gonds.
+- Protège-cylindre : Une plaque sur le point le plus fragile de la serrure.
+
+#### Méthode
+
+1. Visiter : Porte, cadre, charnières et mur : tout est regardé avant de chiffrer.
+2. Décider : Blindage ou porte neuve ? Nous vous donnons un avis franc, avec les raisons.
+3. Chiffrer : Le devis détaille l'acier, la serrure, les cornières et la pose.
+4. Poser : En général dans la journée. Le sol est protégé et la porte ferme le soir.
+5. Régler : Une porte blindée pèse plus lourd : nous ajustons les charnières et la gâche.
+
+#### Blindage ou porte blindée ?
+
+Le blindage coûte en général moins cher et se pose plus vite. Il garde la porte et son style, ce qui compte dans une maison ancienne ou un immeuble au règlement strict.
+
+La porte blindée remplace tout : porte, cadre et serrure, certifiés ensemble. Choisissez-la si votre porte est abîmée ou si votre assureur exige un bloc-porte certifié.
+
+#### Avant de vous décider
+
+- Vérifiez le règlement de copropriété si la face côté palier doit changer.
+- Demandez à votre assureur s'il exige du matériel certifié A2P.
+- Regardez aussi les fenêtres du rez-de-chaussée et la porte du garage.
+- Faites poser le judas en même temps : la porte est déjà démontée.
+
+#### Le blindage alourdit-il la porte ?
+
+Oui, un peu. Nous vérifions les charnières et le cadre avant, et nous les renforçons si nécessaire.
+
+#### Se voit-il de l'extérieur ?
+
+Presque pas. La tôle est à l'intérieur. Seuls la plaque de la serrure et le bord des cornières peuvent se voir.
+
+#### Peut-on blinder une porte vitrée ?
+
+Rarement. Un vitrage reste un point faible. Mieux vaut étudier un vitrage résistant ou une autre porte.
+
+### Porte blindée
+
+Page : /porte-blindee/
+Prix : devis gratuit, selon le modèle, les dimensions et la finition
+
+#### Quand faut-il choisir une porte blindée complète ?
+
+Quand la porte ou son cadre sont abîmés, ou quand l'assureur exige un bloc-porte certifié. La porte, le cadre en acier et la serrure sont conçus pour résister ensemble. Si votre porte est saine, un blindage peut suffire et coûte en général moins cher.
+
+#### Tout remplacer, pour ne laisser aucun point faible
+
+Sur une porte ancienne, le cadre est souvent plus fragile que la serrure. Un bloc-porte blindé règle le problème d'un coup : la porte, l'encadrement en acier et la fermeture arrivent ensemble, essayés ensemble.
+
+C'est aussi un confort. Un modèle bien choisi coupe le bruit de la cage d'escalier et l'air humide de l'hiver. Dans une résidence secondaire du littoral, il évite de penser à la porte toute la semaine.
+
+#### Quand choisir une porte blindée ?
+
+- La porte est fendue ou voilée : Il n'y a plus de base saine pour un blindage.
+- Le cadre bouge : Il suit la porte quand on la pousse.
+- L'assureur l'exige : Certains contrats demandent un bloc-porte certifié.
+- On entend tout : Le palier, la rue, le vent.
+- Après une effraction : Porte et cadre sont à refaire : autant faire mieux.
+
+#### Méthode
+
+1. Visiter : Porte, cadre, mur, sens d'ouverture et passage : tout est mesuré.
+2. Choisir : Niveau de résistance, isolation, couleur, poignée : le devis détaille tout.
+3. Commander : Un bloc-porte se fabrique à vos mesures. Le délai est écrit dans le devis.
+4. Poser : Votre logement n'est jamais laissé ouvert entre deux étapes.
+5. Régler : Jeu, joints, fermeture : la porte doit se verrouiller d'une main.
+
+#### Ce que veulent dire BP1, BP2 et BP3
+
+Ces sigles classent les blocs-portes certifiés A2P, du premier au troisième niveau. Le classement porte sur l'ensemble : la porte, le cadre et la serrure, qui doit elle aussi être certifiée.
+
+Pour une maison ou un appartement, le premier niveau répond déjà à beaucoup de situations. En copropriété, vérifiez le règlement avant de commander : l'aspect de la porte côté palier est souvent imposé.
+
+#### À vérifier avant de commander
+
+- Le règlement de copropriété, pour la couleur et les moulures.
+- Les exigences de votre assurance, par écrit.
+- Le poids de la porte, si le mur est en briques creuses ou en cloison.
+- Les fenêtres : une entrée blindée ne protège pas une baie restée fragile.
+
+#### Combien de temps dure la pose ?
+
+En général, une journée ou moins pour une porte déjà prête. Le délai de fabrication s'ajoute et figure sur le devis.
+
+#### Faut-il l'accord de la copropriété ?
+
+Si l'aspect change côté palier, lisez le règlement avant de commander. On peut choisir une finition très proche des autres portes de l'étage.
+
+#### Une porte blindée isole-t-elle du froid et du bruit ?
+
+Beaucoup de modèles le font. Demandez les valeurs du fabricant : elles varient d'une porte à l'autre.
+
+### Dépannage après effraction
 
 Page : /apres-effraction/
 Prix : devis gratuit, selon l'état de la porte et du cadre
@@ -355,173 +474,229 @@ Souvent, si votre contrat couvre le vol et les dégradations. La décision et la
 
 Oui. Une tentative fragilise le cadre et la serrure. Elle se déclare aussi à l'assurance, photos à l'appui.
 
-### Porte blindée et blindage
+### Verrous et renforts de porte
 
-Page : /porte-blindee/
-Prix : devis gratuit, après une visite et une prise de mesures
+Page : /verrous-et-renforts/
+Prix : devis gratuit, selon le matériel choisi
 
-#### Porte blindée ou blindage : que choisir ?
+#### Un verrou supplémentaire est-il utile ?
 
-Le blindage renforce votre porte actuelle avec une plaque d'acier, des cornières et une serrure à plusieurs points. Il convient si la porte et le cadre sont sains. La porte blindée remplace l'ensemble, cadre compris : c'est la solution la plus solide, et la plus chère.
+Oui : il ajoute un point de fermeture, et donc du temps à celui qui voudrait forcer la porte. Il coûte bien moins cher qu'un blindage. Il faut le fixer solidement, assez loin de la serrure principale, sur une porte et un cadre en bon état.
 
-#### Une porte vaut ce que vaut son cadre
+#### Gagner du temps, c'est déjà se protéger
 
-Un cambrioleur cherche rarement à crocheter une serrure. Il pousse, il écarte, il glisse un levier entre la porte et le mur. La serrure compte, mais les charnières, la gâche et la fixation du cadre comptent autant.
+Aucune fermeture n'est inviolable. Le but est de rendre l'effraction longue et bruyante. Un second verrou, posé en haut ou en bas, oblige à forcer la porte à deux endroits.
 
-C'est pourquoi une visite précède toujours le devis. Une porte en bois plein bien posée se renforce très bien. Une porte creuse d'intérieur, montée en entrée d'appartement, mérite d'être remplacée.
+C'est aussi la bonne réponse pour les portes que l'on oublie : le cellier, la cave, l'abri de jardin, ou la porte qui relie le garage à la maison.
 
-#### Du simple renfort au bloc-porte
+#### Ce que nous pouvons ajouter
 
-- Cornières anti-pince : Des profils en acier qui empêchent de glisser un levier.
-- Protège-cylindre : Une plaque qui couvre le point le plus fragile de la serrure.
-- Serrure trois ou cinq points : Elle ferme en haut, au milieu et en bas.
-- Blindage de la porte : Une tôle d'acier et des charnières renforcées.
-- Bloc-porte blindé : Porte, cadre et serrure certifiés ensemble.
+- Verrou haute sécurité : Il double la serrure, avec son propre cylindre.
+- Barre de pivot : Elle verrouille la porte sur toute sa largeur.
+- Cornière anti-pince : Elle ferme l'espace où passerait un pied-de-biche.
+- Pions côté charnières : Ils retiennent la porte si l'on attaque les gonds.
+- Judas et entrebâilleur : Pour savoir qui sonne avant d'ouvrir.
 
 #### Méthode
 
-1. Visiter : Porte, cadre, mur, sens d'ouverture et passage : tout est mesuré.
-2. Comparer : Renfort, blindage ou remplacement, avec ce que chacun apporte et ce qu'il coûte.
-3. Commander : Un bloc-porte se fabrique à vos mesures. Le délai est écrit dans le devis.
-4. Poser : Votre logement n'est jamais laissé ouvert entre deux étapes.
-5. Régler : Jeu, joints, fermeture : la porte doit se verrouiller d'une main.
+1. Chercher le point faible : Haut, bas, charnières ou cadre : on ne renforce pas au hasard.
+2. Conseiller : Le renfort le plus utile pour votre budget, pas la liste complète.
+3. Annoncer : Le matériel et la pose sont chiffrés par écrit.
+4. Poser : Perçage propre, vis longues ancrées dans le bois sain, aspiration des copeaux.
+5. Essayer : Toutes les fermetures, plusieurs fois, avec vous.
 
-#### Ce que veulent dire BP1, BP2 et BP3
+#### Une clé ou deux ?
 
-Ces sigles classent les blocs-portes certifiés A2P, du premier au troisième niveau. Le classement porte sur l'ensemble : la porte, le cadre et la serrure, qui doit elle aussi être certifiée.
+Avec deux cylindres commandés ensemble, la serrure et le verrou s'ouvrent avec la même clé. C'est plus pratique, et l'on verrouille vraiment les deux.
 
-Pour une maison ou un appartement, le premier niveau répond déjà à beaucoup de situations. En copropriété, vérifiez le règlement avant de commander : l'aspect de la porte côté palier est souvent imposé.
+Deux clés différentes compliquent la tâche d'un voleur qui en aurait trouvé une. Choisissez selon vos habitudes : un verrou que l'on ne ferme jamais ne sert à rien.
 
-#### À vérifier avant de commander
+#### Les erreurs à éviter
 
-- Le règlement de copropriété, pour la couleur et les moulures.
-- Les exigences de votre assurance, par écrit.
-- Le poids de la porte, si le mur est en briques creuses ou en cloison.
-- Les fenêtres : une entrée blindée ne protège pas une baie restée fragile.
+- Un verrou collé à la serrure renforce toujours le même endroit.
+- Un verrou à bouton près d'une vitre s'ouvre en cassant le carreau.
+- Des vis courtes s'arrachent au premier coup d'épaule.
+- Un entrebâilleur aide à parler, pas à se protéger d'une poussée.
 
-#### Combien de temps dure la pose ?
+#### Un verrou suffit-il à sécuriser ma porte ?
 
-En général, une journée ou moins pour une porte déjà prête. Le délai de fabrication s'ajoute et figure sur le devis.
+Il améliore nettement les choses si la porte est solide. Si elle est creuse ou fendue, un blindage ou une porte neuve sera plus efficace.
 
-#### Peut-on blinder une porte ancienne ?
+#### Peut-on poser un verrou en location ?
 
-Oui, si elle est assez épaisse et saine. La tôle se pose à l'intérieur, ce qui garde l'aspect côté rue.
+Demandez d'abord l'accord du propriétaire : il faut percer la porte. Changer le cylindre ne pose pas ce problème.
 
-#### Une porte blindée isole-t-elle du froid et du bruit ?
+#### Posez-vous des judas numériques ?
 
-Beaucoup de modèles le font. Demandez les valeurs du fabricant : elles varient d'une porte à l'autre.
+Oui. L'image s'affiche sur un petit écran à l'intérieur, pratique pour un enfant ou une personne qui voit mal.
 
-### Volets roulants et rideaux métalliques
+### Rideau métallique
 
-Page : /volet-roulant-rideau-metallique/
-Prix : devis gratuit, selon la panne et la taille du tablier
+Page : /rideau-metallique/
+Prix : devis gratuit, selon la panne et la taille du rideau
 
-#### Mon volet roulant est bloqué, que faire ?
+#### Mon rideau métallique est bloqué, que faire ?
 
-Coupez le moteur au tableau, puis regardez si une lame est sortie de la glissière. Si le moteur a chauffé, il se coupe seul : attendez une vingtaine de minutes. S'il tourne sans que le volet bouge, les attaches ont cassé. Ne tirez pas sur le tablier, vous tordriez les lames.
+Ne forcez ni le rideau ni la serrure. S'il est motorisé, coupez l'alimentation au tableau. Regardez si une lame est sortie de sa glissière et ne passez pas dessous. Appelez ensuite en précisant s'il est bloqué ouvert ou fermé : l'urgence n'est pas la même.
 
-#### Le moteur n'est pas toujours en panne
+#### Un rideau bloqué, c'est une journée perdue
 
-Un volet qui ne bouge plus fait penser au moteur. Bien souvent, ce sont les attaches qui relient le tablier à l'axe qui ont cédé, ou une lame qui est sortie de sa glissière. Ces pièces coûtent peu et se changent sans remplacer le volet.
+Bloqué fermé, il vous empêche de travailler. Bloqué ouvert, il laisse la vitrine sans protection toute la nuit. Dites-nous lequel des deux au téléphone.
 
-Pour un commerce, le problème est double : un rideau bloqué fermé empêche de travailler, bloqué ouvert il laisse la vitrine sans protection. Dites-nous lequel des deux au téléphone, l'urgence n'est pas la même.
+La cause est souvent mécanique : une lame sortie de sa glissière, un ressort fatigué, une serrure grippée par la pluie. Sur le port ou en bord de plage, le sel accélère tout cela.
 
 #### Les signes à surveiller
 
-- Le moteur tourne à vide : On l'entend, mais le tablier ne bouge pas : attaches cassées.
-- Plus aucun bruit : Alimentation, interrupteur ou moteur.
-- Le volet monte de travers : Une lame est sortie ou une attache a lâché d'un côté.
-- La sangle s'effiloche : Elle va rompre, volet ouvert ou fermé.
-- Le rideau grince et force : Glissières tordues, axe usé ou ressort fatigué.
+- Il descend de travers : Une lame ou un ressort a lâché d'un côté.
+- Il force ou grince : Glissières tordues ou encrassées.
+- La serrure tourne mal : Usure, corrosion ou tentative d'effraction.
+- Il est lourd à lever : Les ressorts ne portent plus le poids.
+- Des lames sont enfoncées : Choc de véhicule ou effraction.
 
 #### Méthode
 
-1. Sécuriser : Le tablier est bloqué pour qu'il ne tombe pas.
-2. Ouvrir le coffre : L'axe, les attaches, le moteur et les fins de course sont contrôlés.
-3. Chiffrer : Vous voyez la pièce en cause et le prix de son remplacement.
-4. Réparer : Lames, attaches, sangle, moteur ou serrure de rideau.
+1. Sécuriser : Le rideau est calé pour qu'il ne tombe pas.
+2. Chercher : Serrure, lames, glissières, axe et ressorts sont contrôlés.
+3. Chiffrer : Vous voyez la pièce en cause et le prix avant de décider.
+4. Réparer : Sur place si la pièce le permet, sinon nous fermons provisoirement le local.
 5. Régler : Plusieurs montées et descentes complètes avant de partir.
 
-#### Commerçants : ne restez pas ouverts toute la nuit
+#### Et si le rideau est motorisé ?
 
-Si le rideau ne descend plus le soir, nous cherchons d'abord à le fermer, même à la main, pour protéger la vitrine. La réparation complète peut attendre le lendemain.
+Nous faisons le diagnostic et nous intervenons sur la partie mécanique et la serrure. Si le moteur est en cause, nous vous le disons et vous indiquons la marche à suivre.
 
-Un contrôle annuel des glissières, de l'axe et de la serrure évite la plupart des blocages. Il se programme en dehors de vos heures d'ouverture.
+Beaucoup de moteurs ont une manivelle de secours. Repérez-la un jour calme : le matin de la panne, elle vous permettra peut-être d'ouvrir à l'heure.
 
-#### Pour les garder longtemps
+#### Pour éviter la panne
 
-- Ne forcez jamais un volet pris par le givre.
 - Nettoyez les glissières à l'eau claire, surtout près de la mer.
-- Laissez un léger jeu en bas plutôt que d'écraser les lames.
-- Actionnez une fois par mois les volets d'une maison fermée.
+- Lubrifiez la serrure avec un produit sec, pas avec de la graisse.
+- Ne laissez rien appuyé contre le rideau.
+- Au premier bruit inhabituel, faites regarder : une lame coûte moins cher qu'un tablier.
 
-#### Réparez-vous toutes les marques ?
+#### Intervenez-vous tôt le matin ?
 
-Nous intervenons sur les marques courantes. Pour un modèle ancien, nous vérifions d'abord que la pièce existe ou qu'une autre convient.
+Appelez dès que vous constatez le blocage. Nous vous donnons un délai réaliste, selon votre commune et les interventions en cours.
 
-#### Peut-on motoriser un volet manuel ?
+#### Mon rideau ne descend plus ce soir, que faire ?
 
-Souvent, oui. Il faut la place pour le moteur dans l'axe et une alimentation électrique à proximité.
+Nous cherchons d'abord à le fermer, même à la main, pour protéger la vitrine. La réparation complète peut attendre le lendemain.
 
-#### Mon volet s'arrête à mi-hauteur, est-ce le moteur ?
+#### Faites-vous des devis pour les professionnels ?
 
-Pas toujours. Un réglage de fin de course, une lame qui frotte ou une surchauffe donnent le même résultat.
+Oui, écrits et détaillés, avec une facture au nom de la société. Elle est utile à votre assurance en cas d'effraction.
 
-### Portes de garage et portails
+### Coffre-fort
 
-Page : /porte-de-garage-portail/
-Prix : devis gratuit, selon le mécanisme ou le moteur
+Page : /coffre-fort/
+Prix : devis gratuit, selon le modèle et la méthode d'ouverture
 
-#### Ma porte de garage ne s'ouvre plus, que vérifier ?
+#### J'ai oublié le code de mon coffre-fort, que faire ?
 
-Changez la pile de la télécommande, essayez le bouton mural et nettoyez la cellule. Si le moteur force, débrayez-le avec la poignée prévue et ouvrez à la main. Si la porte est très lourde, un ressort ou un câble a cassé : n'y touchez pas et appelez un professionnel.
+Changez d'abord les piles si la serrure est électronique, puis cherchez la clé de secours. Ne multipliez pas les essais : beaucoup de coffres se bloquent. Un serrurier peut l'ouvrir après avoir vérifié qu'il est à vous, le plus souvent sans le détruire.
 
-#### Une porte de garage est lourde, même quand elle paraît légère
+#### Ouvrir sans détruire
 
-Si vous la levez d'une main, c'est grâce à ses ressorts : ils portent presque tout le poids. Quand l'un d'eux casse, la porte devient soudain impossible à soulever et le moteur s'épuise à essayer.
+Selon le modèle, on passe par la serrure de secours, par la manipulation du mécanisme ou, en dernier recours, par un perçage très précis. Dans ce cas, la serrure est remplacée et le coffre reste utilisable.
 
-C'est aussi l'entrée la plus oubliée de la maison. Beaucoup de garages communiquent avec le logement par une porte intérieure sans vraie serrure. Nous regardons les deux.
+Avant d'ouvrir, nous vérifions que le coffre vous appartient ou que vous avez le droit d'y accéder. Pour une succession, préparez un document du notaire.
 
-#### Les signes à surveiller
+#### Les situations les plus courantes
 
-- Porte très lourde : Un ressort ou un câble a cassé. Ne l'utilisez plus.
-- Elle s'arrête en route : Rail déformé, roulette usée ou cellule masquée.
-- Le moteur tourne seul : L'entraînement est débrayé ou cassé.
-- Le portail ne ferme plus : Un pilier ou un gond a bougé, la gâche n'est plus en face.
-- La serrure est grippée : La pluie et le sel l'ont figée.
+- Code oublié : Coffre d'un proche, d'un ancien bureau ou peu utilisé.
+- Clavier muet : Les piles sont souvent seules en cause.
+- Clé perdue ou cassée : Beaucoup de coffres ont une seconde serrure.
+- Poignée bloquée : Un objet appuie parfois sur la porte, à l'intérieur.
+- Coffre jamais fixé : Il peut être emporté et ouvert ailleurs.
 
 #### Méthode
 
-1. Mettre à l'arrêt : Moteur coupé, porte calée : personne ne passe dessous.
-2. Contrôler : Ressorts, câbles, rails, charnières, puis moteur et cellules.
-3. Chiffrer : Une pièce à changer ou un ensemble trop usé : vous avez les deux chiffres.
-4. Réparer : Les ressorts et les câbles se changent par paire, pour garder l'équilibre.
-5. Tester : La porte doit tenir seule à mi-hauteur, et s'arrêter devant un obstacle.
+1. Identifier : Marque, modèle, type de serrure : une photo de la porte nous aide beaucoup.
+2. Vérifier : Votre identité et votre droit d'ouvrir ce coffre.
+3. Annoncer : La méthode prévue, le risque pour la serrure et le prix, par écrit.
+4. Ouvrir : De la méthode la plus douce à la plus lourde.
+5. Remettre en service : Nouvelle serrure ou nouveau code, que vous choisissez seul.
 
-#### En copropriété, l'entretien n'est pas une option
+#### Bien choisir un coffre neuf
 
-Les portes automatiques de garage d'un immeuble d'habitation doivent être entretenues par un professionnel, avec un contrat écrit. C'est au syndic de s'en occuper.
+Le bon modèle dépend de ce que vous y rangez : papiers, bijoux, argent, armes. Votre assureur peut exiger un niveau de résistance précis : demandez-lui avant d'acheter.
 
-Si la porte de votre parking est restée ouverte ou se referme trop vite, prévenez-le sans attendre. Pour une maison individuelle, un contrôle par an est une bonne habitude.
+Un coffre se scelle, au sol ou au mur. Même lourd, un coffre simplement posé peut partir avec les voleurs. Vérifiez aussi que le plancher supporte son poids, surtout dans une maison ancienne.
 
-#### Trois minutes par an
+#### Les bonnes habitudes
 
-- Débrayez le moteur et levez la porte à la main : elle doit rester en place à mi-course.
-- Dépoussiérez les cellules avec un chiffon doux.
-- Lubrifiez les charnières et les roulettes, pas les rails.
-- Gardez la clé de débrayage hors du garage, sinon une panne de courant vous laisse dehors.
+- Changez les piles une fois par an, à date fixe.
+- Gardez la clé de secours hors du coffre, et hors de la maison si possible.
+- Ne choisissez ni une date de naissance ni 0000.
+- Confiez le code sous enveloppe à une personne sûre.
 
-#### Puis-je changer un ressort moi-même ?
+#### Allez-vous détruire mon coffre pour l'ouvrir ?
 
-Non, c'est dangereux. Un ressort tendu peut blesser gravement quand il se libère.
+Nous essayons d'abord les méthodes sans dégât. S'il faut percer, le trou est petit, la serrure est changée et le coffre peut resservir.
 
-#### Ma télécommande ne répond plus, faut-il tout changer ?
+#### Pouvez-vous changer seulement le code ?
 
-Pas forcément. Une pile, une reprogrammation ou une télécommande compatible suffisent souvent.
+Oui, si le coffre est ouvert ou si vous avez l'ancien code. C'est à faire après un déménagement ou le départ d'un employé.
 
-#### Peut-on renforcer une porte de garage ?
+#### Et si je ne suis pas le propriétaire ?
 
-Oui : verrous latéraux, serrure plus solide, et surtout une vraie serrure sur la porte entre le garage et la maison.
+Il nous faut alors l'accord du propriétaire ou un document officiel. Sans cela, nous n'ouvrons pas.
+
+### Contrôle d'accès et serrure connectée
+
+Page : /controle-acces/
+Prix : devis gratuit, selon le nombre de portes et d'utilisateurs
+
+#### Une serrure connectée est-elle une bonne idée ?
+
+Oui, si vous donnez souvent accès à d'autres personnes : locataires de vacances, aide à domicile, employés. Vous créez un code ou un accès pour quelques jours, sans faire de double. Choisissez un modèle reconnu, compatible avec votre porte, et gardez toujours une clé de secours.
+
+#### Savoir qui entre, sans courir après les clés
+
+Dans une location de vacances à Carnac ou à Sarzeau, chaque arrivée demande une remise de clés. Un code valable du samedi au samedi règle la question, et vous n'avez plus de cylindre à changer après une clé perdue.
+
+Dans un immeuble ou une entreprise, le besoin est différent : la porte doit se refermer seule, s'ouvrir pour les bonnes personnes et laisser sortir tout le monde en cas d'alerte.
+
+#### Les équipements que nous posons
+
+- Serrure connectée : Ouverture par téléphone, code ou badge, avec une clé de secours.
+- Boîte à clés : La solution simple pour une location de courte durée.
+- Digicode et badge : Pour une porte de hall, un portillon ou un bureau.
+- Ferme-porte : La porte se referme toujours, sans claquer.
+- Barre anti-panique : Pour les issues de secours des lieux qui reçoivent du public.
+
+#### Méthode
+
+1. Compter : Combien de portes, combien de personnes, à quelles heures ?
+2. Visiter : Porte, alimentation électrique et règles de sécurité du bâtiment.
+3. Chiffrer : Un devis écrit, avec le matériel et ce qu'il faudra entretenir.
+4. Poser : La porte reste utilisable pendant les travaux.
+5. Expliquer : Vous créez et supprimez un accès devant nous, avant notre départ.
+
+#### Le plan de clés, sans électronique
+
+Pour une entreprise ou un immeuble, il existe une solution toute mécanique : chaque clé n'ouvre que certaines portes, et une clé générale les ouvre toutes. On appelle cela un organigramme.
+
+Il se dessine avant la commande, porte par porte. Prévoyez un peu plus large que vos besoins : ajouter un bureau est simple si la place a été réservée.
+
+#### Avant d'acheter
+
+- Vérifiez que la serrure garde une ouverture par clé.
+- Demandez comment elle se comporte pile vide ou sans Internet.
+- Supprimez un code dès qu'il n'est plus utile.
+- En copropriété, faites voter les travaux sur la porte du hall.
+
+#### Que se passe-t-il pendant une coupure de courant ?
+
+Une serrure connectée fonctionne en général sur piles et garde une clé de secours. Pour une porte de hall ou une issue, nous prévoyons un fonctionnement conforme aux règles de sécurité.
+
+#### Travaillez-vous avec les syndics ?
+
+Oui : porte de hall, digicode, ferme-porte, serrures de caves et de boîtes aux lettres, avec un devis à présenter en assemblée.
+
+#### Puis-je garder ma serrure actuelle ?
+
+Souvent, oui. Beaucoup de modèles connectés se fixent sur le cylindre en place, côté intérieur. Une photo de votre porte nous permet de vérifier.
 
 ## Secteurs du Morbihan
 
@@ -529,7 +704,7 @@ Oui : verrous latéraux, serrure plus solide, et surtout une vraie serrure sur l
 
 Derrière les remparts de Vannes, beaucoup de portes ont plus d'un siècle. Le bois a bougé, le cadre n'est plus droit et la serrure d'origine côtoie un verrou ajouté plus tard. On y travaille sans percer au hasard, pour garder la porte. Autour, à Saint-Avé, Séné ou Theix-Noyalo, les pavillons ont surtout des portes à plusieurs points, qui demandent un bon réglage.
 
-Sur la presqu'île de Rhuys, de Sarzeau à Arzon, une partie des maisons reste fermée plusieurs mois. À la réouverture, le cylindre est dur, le volet ne remonte plus et la clé du portail tourne mal. À l'Île-aux-Moines et à l'Île-d'Arz, nous préparons tout avant de prendre le bateau.
+Sur la presqu'île de Rhuys, de Sarzeau à Arzon, une partie des maisons reste fermée plusieurs mois. À la réouverture, le cylindre est dur, le verrou accroche et la clé du portail tourne mal. À l'Île-aux-Moines et à l'Île-d'Arz, nous préparons tout avant de prendre le bateau.
 
 Souvent rencontré : Portes anciennes dont le cadre a bougé ; Cylindres durcis dans les maisons fermées l'hiver ; Clés perdues pendant les vacances.
 
@@ -537,7 +712,7 @@ Communes : Arradon (56610), Arzon (56640), Brandivy (56390), Colpo (56390), Elve
 
 ### Auray, Quiberon et Belle-Île
 
-De Carnac à Quiberon, le vent pousse le sel jusque dans les serrures. Un cylindre ordinaire y dure moins longtemps qu'à l'intérieur des terres, et les ferrures des volets rouillent avant l'heure. À Auray, les maisons du quartier de Saint-Goustan ont de vieilles portes en bois que l'humidité de la rivière fait gonfler.
+De Carnac à Quiberon, le vent pousse le sel jusque dans les serrures. Un cylindre ordinaire y dure moins longtemps qu'à l'intérieur des terres, et les verrous rouillent avant l'heure. À Auray, les maisons du quartier de Saint-Goustan ont de vieilles portes en bois que l'humidité de la rivière fait gonfler.
 
 L'été, les locations saisonnières changent d'occupants chaque semaine : un trousseau se perd vite. À Belle-Île, à Houat et à Hœdic, nous vous demandons des photos et des mesures au téléphone, pour embarquer avec le bon cylindre.
 
@@ -569,9 +744,9 @@ Communes : Baud (56150), Bignan (56500), Bubry (56310), Cléguérec (56480), Cr�
 
 Josselin et Malestroit ont gardé leurs maisons à pans de bois. Une porte neuve y serait déplacée, et parfois soumise à autorisation : nous cherchons d'abord à réparer, puis à renforcer sans que cela se voie de la rue.
 
-Autour de Ploërmel, de Guer et de Mauron, les lotissements récents ont des portes à relevage, celles dont on lève la poignée avant de tourner la clé. Quand la poignée force, il faut régler la porte avant que le mécanisme casse. Dans les hameaux, ce sont plutôt les portails et les portes de garage qui nous appellent.
+Autour de Ploërmel, de Guer et de Mauron, les lotissements récents ont des portes à relevage, celles dont on lève la poignée avant de tourner la clé. Quand la poignée force, il faut régler la porte avant que le mécanisme casse. Dans les hameaux, c'est souvent la porte entre le garage et la maison qu'il faut renforcer.
 
-Souvent rencontré : Portes à relevage mal réglées ; Maisons anciennes à protéger discrètement ; Portes de garage au ressort cassé.
+Souvent rencontré : Portes à relevage mal réglées ; Maisons anciennes à protéger discrètement ; Portes de garage sans verrou.
 
 Communes : Augan (56800), Beignon (56380), Billio (56420), Bohal (56140), Bréhan (56580), Brignac (56430), Buléon (56420), Campénéac (56800), Caro (56140), Concoret (56430), Cruguel (56420), Évriguet (56490), Forges de Lanouée (56120), Gourhel (56800), Guégon (56120), Guéhenno (56420), Guer (56380), Guillac (56800), Guilliers (56490), Helléan (56120), Josselin (56120), La Croix-Helléan (56120), La Grée-Saint-Laurent (56120), La Trinité-Porhoët (56490), Lantillac (56120), Lizio (56460), Loyat (56800), Malestroit (56140), Mauron (56430), Ménéac (56490), Missiriac (56140), Mohon (56490), Monteneuf (56380), Montertelot (56800), Néant-sur-Yvel (56430), Pleucadeuc (56140), Pleugriffet (56120), Ploërmel (56800), Porcaro (56380), Réminiac (56140), Ruffiac (56140), Saint-Abraham (56140), Saint-Brieuc-de-Mauron (56430), Saint-Congard (56140), Saint-Gravé (56220), Saint-Laurent-sur-Oust (56140), Saint-Léry (56430), Saint-Malo-de-Beignon (56380), Saint-Malo-des-Trois-Fontaines (56490), Saint-Marcel (56140), Saint-Servant (56120), Sérent (56460), Taupont (56800), Tréhorenteuc (56430), Val d'Oust (56460).
 
@@ -579,7 +754,7 @@ Communes : Augan (56800), Beignon (56380), Billio (56420), Bohal (56140), Bréha
 
 De Questembert à Rochefort-en-Terre et à La Gacilly, les maisons en pierre ont été agrandies au fil du temps. Elles ont souvent trois ou quatre portes, chacune avec sa clé. Des cylindres identiques règlent la question : une seule clé pour toute la maison.
 
-Vers Muzillac, Damgan et Pénestin, les maisons de vacances restent vides une bonne partie de l'année. Un contrôle des fermetures avant l'hiver, volets compris, évite les mauvaises surprises. À La Roche-Bernard et vers Allaire, nous voyons surtout des serrures fatiguées et des portes qui frottent.
+Vers Muzillac, Damgan et Pénestin, les maisons de vacances restent vides une bonne partie de l'année. Un contrôle des serrures et des verrous avant l'hiver évite les mauvaises surprises. À La Roche-Bernard et vers Allaire, nous voyons surtout des serrures fatiguées et des portes qui frottent.
 
 Souvent rencontré : Une clé différente pour chaque porte ; Maisons de vacances à sécuriser avant l'hiver ; Portes qui frottent sur un sol inégal.
 
