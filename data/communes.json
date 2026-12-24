@@ -1,0 +1,3241 @@
+[
+{
+"nom": "Allaire",
+"slug": "allaire",
+"cp": [
+"56350"
+],
+"population": 3955,
+"lon": -2.1773,
+"lat": 47.6393,
+"km": 0,
+"pole": "allaire",
+"secteur": "questembert"
+},
+{
+"nom": "Ambon",
+"slug": "ambon",
+"cp": [
+"56190"
+],
+"population": 2101,
+"lon": -2.5411,
+"lat": 47.5573,
+"km": 5,
+"pole": "muzillac",
+"secteur": "questembert"
+},
+{
+"nom": "Arradon",
+"slug": "arradon",
+"cp": [
+"56610"
+],
+"population": 5835,
+"lon": -2.8226,
+"lat": 47.6341,
+"km": 6,
+"pole": "vannes",
+"secteur": "vannes"
+},
+{
+"nom": "Arzal",
+"slug": "arzal",
+"cp": [
+"56190"
+],
+"population": 1846,
+"lon": -2.4041,
+"lat": 47.5216,
+"km": 6,
+"pole": "muzillac",
+"secteur": "questembert"
+},
+{
+"nom": "Arzon",
+"slug": "arzon",
+"cp": [
+"56640"
+],
+"population": 2271,
+"lon": -2.8861,
+"lat": 47.5474,
+"km": 10,
+"pole": "sarzeau",
+"secteur": "vannes"
+},
+{
+"nom": "Augan",
+"slug": "augan",
+"cp": [
+"56800"
+],
+"population": 1569,
+"lon": -2.2676,
+"lat": 47.9125,
+"km": 8,
+"pole": "ploermel",
+"secteur": "ploermel"
+},
+{
+"nom": "Auray",
+"slug": "auray",
+"cp": [
+"56400"
+],
+"population": 14207,
+"lon": -2.9905,
+"lat": 47.6675,
+"km": 0,
+"pole": "auray",
+"secteur": "auray"
+},
+{
+"nom": "Baden",
+"slug": "baden",
+"cp": [
+"56870"
+],
+"population": 5086,
+"lon": -2.9031,
+"lat": 47.6153,
+"km": 9,
+"pole": "auray",
+"secteur": "auray"
+},
+{
+"nom": "Bangor",
+"slug": "bangor",
+"cp": [
+"56360"
+],
+"population": 994,
+"lon": -3.1925,
+"lat": 47.3132,
+"km": 4,
+"pole": "le-palais",
+"secteur": "auray"
+},
+{
+"nom": "Baud",
+"slug": "baud",
+"cp": [
+"56150"
+],
+"population": 6367,
+"lon": -3.0307,
+"lat": 47.8756,
+"km": 0,
+"pole": "baud",
+"secteur": "pontivy"
+},
+{
+"nom": "Béganne",
+"slug": "beganne",
+"cp": [
+"56350"
+],
+"population": 1493,
+"lon": -2.2442,
+"lat": 47.6027,
+"km": 6,
+"pole": "allaire",
+"secteur": "questembert"
+},
+{
+"nom": "Beignon",
+"slug": "beignon",
+"cp": [
+"56380"
+],
+"population": 1944,
+"lon": -2.1803,
+"lat": 47.9658,
+"km": 7,
+"pole": "guer",
+"secteur": "ploermel"
+},
+{
+"nom": "Belz",
+"slug": "belz",
+"cp": [
+"56550"
+],
+"population": 3893,
+"lon": -3.1616,
+"lat": 47.6723,
+"km": 0,
+"pole": "belz",
+"secteur": "auray"
+},
+{
+"nom": "Berné",
+"slug": "berne",
+"cp": [
+"56240"
+],
+"population": 1551,
+"lon": -3.3738,
+"lat": 47.9848,
+"km": 7,
+"pole": "plouay",
+"secteur": "lorient"
+},
+{
+"nom": "Berric",
+"slug": "berric",
+"cp": [
+"56230"
+],
+"population": 2129,
+"lon": -2.5273,
+"lat": 47.6385,
+"km": 7,
+"pole": "questembert",
+"secteur": "questembert"
+},
+{
+"nom": "Bignan",
+"slug": "bignan",
+"cp": [
+"56500"
+],
+"population": 2757,
+"lon": -2.7596,
+"lat": 47.8771,
+"km": 6,
+"pole": "locmine",
+"secteur": "pontivy"
+},
+{
+"nom": "Billiers",
+"slug": "billiers",
+"cp": [
+"56190"
+],
+"population": 1066,
+"lon": -2.4794,
+"lat": 47.5235,
+"km": 4,
+"pole": "muzillac",
+"secteur": "questembert"
+},
+{
+"nom": "Billio",
+"slug": "billio",
+"cp": [
+"56420"
+],
+"population": 335,
+"lon": -2.6476,
+"lat": 47.8678,
+"km": 12,
+"pole": "josselin",
+"secteur": "ploermel"
+},
+{
+"nom": "Bohal",
+"slug": "bohal",
+"cp": [
+"56140"
+],
+"population": 873,
+"lon": -2.447,
+"lat": 47.7847,
+"km": 5,
+"pole": "malestroit",
+"secteur": "ploermel"
+},
+{
+"nom": "Brandérion",
+"slug": "branderion",
+"cp": [
+"56700"
+],
+"population": 1494,
+"lon": -3.1933,
+"lat": 47.7924,
+"km": 6,
+"pole": "hennebont",
+"secteur": "lorient"
+},
+{
+"nom": "Brandivy",
+"slug": "brandivy",
+"cp": [
+"56390"
+],
+"population": 1466,
+"lon": -2.9222,
+"lat": 47.7842,
+"km": 6,
+"pole": "grand-champ",
+"secteur": "vannes"
+},
+{
+"nom": "Brech",
+"slug": "brech",
+"cp": [
+"56400"
+],
+"population": 7052,
+"lon": -3.0241,
+"lat": 47.7094,
+"km": 5,
+"pole": "auray",
+"secteur": "auray"
+},
+{
+"nom": "Bréhan",
+"slug": "brehan",
+"cp": [
+"56580"
+],
+"population": 2306,
+"lon": -2.6868,
+"lat": 48.0701,
+"km": 17,
+"pole": "josselin",
+"secteur": "ploermel"
+},
+{
+"nom": "Brignac",
+"slug": "brignac",
+"cp": [
+"56430"
+],
+"population": 200,
+"lon": -2.3952,
+"lat": 48.1122,
+"km": 7,
+"pole": "mauron",
+"secteur": "ploermel"
+},
+{
+"nom": "Bubry",
+"slug": "bubry",
+"cp": [
+"56310"
+],
+"population": 2242,
+"lon": -3.1762,
+"lat": 47.9688,
+"km": 11,
+"pole": "guemene-sur-scorff",
+"secteur": "pontivy"
+},
+{
+"nom": "Buléon",
+"slug": "buleon",
+"cp": [
+"56420"
+],
+"population": 547,
+"lon": -2.675,
+"lat": 47.9202,
+"km": 10,
+"pole": "josselin",
+"secteur": "ploermel"
+},
+{
+"nom": "Caden",
+"slug": "caden",
+"cp": [
+"56220"
+],
+"population": 1641,
+"lon": -2.2994,
+"lat": 47.6405,
+"km": 9,
+"pole": "allaire",
+"secteur": "questembert"
+},
+{
+"nom": "Calan",
+"slug": "calan",
+"cp": [
+"56240"
+],
+"population": 1277,
+"lon": -3.3121,
+"lat": 47.8804,
+"km": 6,
+"pole": "plouay",
+"secteur": "lorient"
+},
+{
+"nom": "Camoël",
+"slug": "camoel",
+"cp": [
+"56130"
+],
+"population": 1183,
+"lon": -2.3985,
+"lat": 47.4773,
+"km": 9,
+"pole": "la-roche-bernard",
+"secteur": "questembert"
+},
+{
+"nom": "Camors",
+"slug": "camors",
+"cp": [
+"56330"
+],
+"population": 3260,
+"lon": -3.0001,
+"lat": 47.83,
+"km": 5,
+"pole": "pluvigner",
+"secteur": "auray"
+},
+{
+"nom": "Campénéac",
+"slug": "campeneac",
+"cp": [
+"56800"
+],
+"population": 1991,
+"lon": -2.2779,
+"lat": 47.9626,
+"km": 9,
+"pole": "ploermel",
+"secteur": "ploermel"
+},
+{
+"nom": "Carentoir",
+"slug": "carentoir",
+"cp": [
+"56910"
+],
+"population": 3232,
+"lon": -2.131,
+"lat": 47.8234,
+"km": 7,
+"pole": "la-gacilly",
+"secteur": "questembert"
+},
+{
+"nom": "Carnac",
+"slug": "carnac",
+"cp": [
+"56340"
+],
+"population": 4194,
+"lon": -3.07,
+"lat": 47.6085,
+"km": 0,
+"pole": "carnac",
+"secteur": "auray"
+},
+{
+"nom": "Caro",
+"slug": "caro",
+"cp": [
+"56140"
+],
+"population": 1126,
+"lon": -2.3277,
+"lat": 47.8621,
+"km": 7,
+"pole": "ploermel",
+"secteur": "ploermel"
+},
+{
+"nom": "Caudan",
+"slug": "caudan",
+"cp": [
+"56850"
+],
+"population": 7206,
+"lon": -3.3414,
+"lat": 47.8133,
+"km": 5,
+"pole": "hennebont",
+"secteur": "lorient"
+},
+{
+"nom": "Cléguer",
+"slug": "cleguer",
+"cp": [
+"56620"
+],
+"population": 3460,
+"lon": -3.3652,
+"lat": 47.8653,
+"km": 7,
+"pole": "plouay",
+"secteur": "lorient"
+},
+{
+"nom": "Cléguérec",
+"slug": "cleguerec",
+"cp": [
+"56480"
+],
+"population": 2885,
+"lon": -3.0637,
+"lat": 48.1281,
+"km": 9,
+"pole": "pontivy",
+"secteur": "pontivy"
+},
+{
+"nom": "Colpo",
+"slug": "colpo",
+"cp": [
+"56390"
+],
+"population": 2296,
+"lon": -2.8066,
+"lat": 47.8166,
+"km": 7,
+"pole": "grand-champ",
+"secteur": "vannes"
+},
+{
+"nom": "Concoret",
+"slug": "concoret",
+"cp": [
+"56430"
+],
+"population": 758,
+"lon": -2.2094,
+"lat": 48.0656,
+"km": 7,
+"pole": "mauron",
+"secteur": "ploermel"
+},
+{
+"nom": "Cournon",
+"slug": "cournon",
+"cp": [
+"56200"
+],
+"population": 812,
+"lon": -2.0982,
+"lat": 47.7495,
+"km": 4,
+"pole": "la-gacilly",
+"secteur": "questembert"
+},
+{
+"nom": "Crach",
+"slug": "crach",
+"cp": [
+"56950"
+],
+"population": 3423,
+"lon": -3.0004,
+"lat": 47.6304,
+"km": 4,
+"pole": "auray",
+"secteur": "auray"
+},
+{
+"nom": "Crédin",
+"slug": "credin",
+"cp": [
+"56580"
+],
+"population": 1483,
+"lon": -2.765,
+"lat": 48.039,
+"km": 16,
+"pole": "pontivy",
+"secteur": "pontivy"
+},
+{
+"nom": "Cruguel",
+"slug": "cruguel",
+"cp": [
+"56420"
+],
+"population": 664,
+"lon": -2.5906,
+"lat": 47.8781,
+"km": 9,
+"pole": "josselin",
+"secteur": "ploermel"
+},
+{
+"nom": "Damgan",
+"slug": "damgan",
+"cp": [
+"56750"
+],
+"population": 1943,
+"lon": -2.5857,
+"lat": 47.5224,
+"km": 9,
+"pole": "muzillac",
+"secteur": "questembert"
+},
+{
+"nom": "Elven",
+"slug": "elven",
+"cp": [
+"56250"
+],
+"population": 6651,
+"lon": -2.593,
+"lat": 47.7328,
+"km": 0,
+"pole": "elven",
+"secteur": "vannes"
+},
+{
+"nom": "Erdeven",
+"slug": "erdeven",
+"cp": [
+"56410"
+],
+"population": 4008,
+"lon": -3.1562,
+"lat": 47.637,
+"km": 4,
+"pole": "belz",
+"secteur": "auray"
+},
+{
+"nom": "Étel",
+"slug": "etel",
+"cp": [
+"56410"
+],
+"population": 2074,
+"lon": -3.1984,
+"lat": 47.6567,
+"km": 3,
+"pole": "belz",
+"secteur": "auray"
+},
+{
+"nom": "Évellys",
+"slug": "evellys",
+"cp": [
+"56500"
+],
+"population": 3379,
+"lon": -2.8701,
+"lat": 47.9748,
+"km": 11,
+"pole": "locmine",
+"secteur": "pontivy"
+},
+{
+"nom": "Évriguet",
+"slug": "evriguet",
+"cp": [
+"56490"
+],
+"population": 210,
+"lon": -2.405,
+"lat": 48.0835,
+"km": 7,
+"pole": "mauron",
+"secteur": "ploermel"
+},
+{
+"nom": "Férel",
+"slug": "ferel",
+"cp": [
+"56130"
+],
+"population": 3499,
+"lon": -2.3397,
+"lat": 47.4872,
+"km": 5,
+"pole": "la-roche-bernard",
+"secteur": "questembert"
+},
+{
+"nom": "Forges de Lanouée",
+"slug": "forges-de-lanouee",
+"cp": [
+"56120"
+],
+"population": 2253,
+"lon": -2.5807,
+"lat": 48.0107,
+"km": 7,
+"pole": "josselin",
+"secteur": "ploermel"
+},
+{
+"nom": "Gâvres",
+"slug": "gavres",
+"cp": [
+"56680"
+],
+"population": 696,
+"lon": -3.3349,
+"lat": 47.6952,
+"km": 2,
+"pole": "port-louis",
+"secteur": "lorient"
+},
+{
+"nom": "Gestel",
+"slug": "gestel",
+"cp": [
+"56530"
+],
+"population": 2601,
+"lon": -3.4376,
+"lat": 47.8083,
+"km": 4,
+"pole": "guidel",
+"secteur": "lorient"
+},
+{
+"nom": "Gourhel",
+"slug": "gourhel",
+"cp": [
+"56800"
+],
+"population": 711,
+"lon": -2.3591,
+"lat": 47.9393,
+"km": 3,
+"pole": "ploermel",
+"secteur": "ploermel"
+},
+{
+"nom": "Gourin",
+"slug": "gourin",
+"cp": [
+"56110"
+],
+"population": 3960,
+"lon": -3.6041,
+"lat": 48.1366,
+"km": 0,
+"pole": "gourin",
+"secteur": "pontivy"
+},
+{
+"nom": "Grand-Champ",
+"slug": "grand-champ",
+"cp": [
+"56390"
+],
+"population": 5929,
+"lon": -2.8478,
+"lat": 47.7608,
+"km": 0,
+"pole": "grand-champ",
+"secteur": "vannes"
+},
+{
+"nom": "Groix",
+"slug": "groix",
+"cp": [
+"56590"
+],
+"population": 2310,
+"lon": -3.4643,
+"lat": 47.6372,
+"km": 0,
+"pole": "groix",
+"secteur": "lorient"
+},
+{
+"nom": "Guégon",
+"slug": "guegon",
+"cp": [
+"56120"
+],
+"population": 2365,
+"lon": -2.5862,
+"lat": 47.9255,
+"km": 4,
+"pole": "josselin",
+"secteur": "ploermel"
+},
+{
+"nom": "Guéhenno",
+"slug": "guehenno",
+"cp": [
+"56420"
+],
+"population": 814,
+"lon": -2.6517,
+"lat": 47.8919,
+"km": 10,
+"pole": "josselin",
+"secteur": "ploermel"
+},
+{
+"nom": "Gueltas",
+"slug": "gueltas",
+"cp": [
+"56920"
+],
+"population": 551,
+"lon": -2.8105,
+"lat": 48.0916,
+"km": 12,
+"pole": "pontivy",
+"secteur": "pontivy"
+},
+{
+"nom": "Guémené-sur-Scorff",
+"slug": "guemene-sur-scorff",
+"cp": [
+"56160"
+],
+"population": 1175,
+"lon": -3.2052,
+"lat": 48.0661,
+"km": 0,
+"pole": "guemene-sur-scorff",
+"secteur": "pontivy"
+},
+{
+"nom": "Guénin",
+"slug": "guenin",
+"cp": [
+"56150"
+],
+"population": 1921,
+"lon": -2.9665,
+"lat": 47.9055,
+"km": 6,
+"pole": "baud",
+"secteur": "pontivy"
+},
+{
+"nom": "Guer",
+"slug": "guer",
+"cp": [
+"56380"
+],
+"population": 6208,
+"lon": -2.1291,
+"lat": 47.9078,
+"km": 0,
+"pole": "guer",
+"secteur": "ploermel"
+},
+{
+"nom": "Guern",
+"slug": "guern",
+"cp": [
+"56310"
+],
+"population": 1411,
+"lon": -3.1023,
+"lat": 48.0347,
+"km": 8,
+"pole": "guemene-sur-scorff",
+"secteur": "pontivy"
+},
+{
+"nom": "Guidel",
+"slug": "guidel",
+"cp": [
+"56520"
+],
+"population": 12338,
+"lon": -3.4924,
+"lat": 47.7944,
+"km": 0,
+"pole": "guidel",
+"secteur": "lorient"
+},
+{
+"nom": "Guillac",
+"slug": "guillac",
+"cp": [
+"56800"
+],
+"population": 1396,
+"lon": -2.4792,
+"lat": 47.9239,
+"km": 6,
+"pole": "josselin",
+"secteur": "ploermel"
+},
+{
+"nom": "Guilliers",
+"slug": "guilliers",
+"cp": [
+"56490"
+],
+"population": 1368,
+"lon": -2.4151,
+"lat": 48.0519,
+"km": 9,
+"pole": "mauron",
+"secteur": "ploermel"
+},
+{
+"nom": "Guiscriff",
+"slug": "guiscriff",
+"cp": [
+"56560"
+],
+"population": 2037,
+"lon": -3.6233,
+"lat": 48.0428,
+"km": 9,
+"pole": "le-faouet",
+"secteur": "pontivy"
+},
+{
+"nom": "Helléan",
+"slug": "hellean",
+"cp": [
+"56120"
+],
+"population": 395,
+"lon": -2.4806,
+"lat": 47.9679,
+"km": 5,
+"pole": "josselin",
+"secteur": "ploermel"
+},
+{
+"nom": "Hennebont",
+"slug": "hennebont",
+"cp": [
+"56700"
+],
+"population": 15910,
+"lon": -3.2704,
+"lat": 47.8076,
+"km": 0,
+"pole": "hennebont",
+"secteur": "lorient"
+},
+{
+"nom": "Hœdic",
+"slug": "hoedic",
+"cp": [
+"56170"
+],
+"population": 104,
+"lon": -2.8753,
+"lat": 47.3401,
+"km": 22,
+"pole": "le-palais",
+"secteur": "auray"
+},
+{
+"nom": "Île-aux-Moines",
+"slug": "ile-aux-moines",
+"cp": [
+"56780"
+],
+"population": 630,
+"lon": -2.8486,
+"lat": 47.5863,
+"km": 10,
+"pole": "sarzeau",
+"secteur": "vannes"
+},
+{
+"nom": "Île-d'Arz",
+"slug": "ile-d-arz",
+"cp": [
+"56840"
+],
+"population": 321,
+"lon": -2.7988,
+"lat": 47.5917,
+"km": 8,
+"pole": "vannes",
+"secteur": "vannes"
+},
+{
+"nom": "Île-d'Houat",
+"slug": "ile-d-houat",
+"cp": [
+"56170"
+],
+"population": 219,
+"lon": -2.9679,
+"lat": 47.3904,
+"km": 16,
+"pole": "quiberon",
+"secteur": "auray"
+},
+{
+"nom": "Inguiniel",
+"slug": "inguiniel",
+"cp": [
+"56240"
+],
+"population": 2188,
+"lon": -3.2603,
+"lat": 47.9557,
+"km": 7,
+"pole": "plouay",
+"secteur": "lorient"
+},
+{
+"nom": "Inzinzac-Lochrist",
+"slug": "inzinzac-lochrist",
+"cp": [
+"56650"
+],
+"population": 6691,
+"lon": -3.252,
+"lat": 47.8564,
+"km": 6,
+"pole": "hennebont",
+"secteur": "lorient"
+},
+{
+"nom": "Josselin",
+"slug": "josselin",
+"cp": [
+"56120"
+],
+"population": 2584,
+"lon": -2.5479,
+"lat": 47.9541,
+"km": 0,
+"pole": "josselin",
+"secteur": "ploermel"
+},
+{
+"nom": "Kerfourn",
+"slug": "kerfourn",
+"cp": [
+"56920"
+],
+"population": 852,
+"lon": -2.8374,
+"lat": 48.0433,
+"km": 10,
+"pole": "pontivy",
+"secteur": "pontivy"
+},
+{
+"nom": "Kergrist",
+"slug": "kergrist",
+"cp": [
+"56300"
+],
+"population": 714,
+"lon": -2.9287,
+"lat": 48.1473,
+"km": 9,
+"pole": "pontivy",
+"secteur": "pontivy"
+},
+{
+"nom": "Kernascléden",
+"slug": "kernascleden",
+"cp": [
+"56540"
+],
+"population": 418,
+"lon": -3.3291,
+"lat": 48.0084,
+"km": 9,
+"pole": "plouay",
+"secteur": "lorient"
+},
+{
+"nom": "Kervignac",
+"slug": "kervignac",
+"cp": [
+"56700"
+],
+"population": 7204,
+"lon": -3.2479,
+"lat": 47.7688,
+"km": 5,
+"pole": "hennebont",
+"secteur": "lorient"
+},
+{
+"nom": "La Chapelle-Neuve",
+"slug": "la-chapelle-neuve",
+"cp": [
+"56500"
+],
+"population": 1001,
+"lon": -2.934,
+"lat": 47.8558,
+"km": 8,
+"pole": "baud",
+"secteur": "pontivy"
+},
+{
+"nom": "La Croix-Helléan",
+"slug": "la-croix-hellean",
+"cp": [
+"56120"
+],
+"population": 892,
+"lon": -2.511,
+"lat": 47.9638,
+"km": 3,
+"pole": "josselin",
+"secteur": "ploermel"
+},
+{
+"nom": "La Gacilly",
+"slug": "la-gacilly",
+"cp": [
+"56200"
+],
+"population": 3995,
+"lon": -2.1402,
+"lat": 47.7638,
+"km": 0,
+"pole": "la-gacilly",
+"secteur": "questembert"
+},
+{
+"nom": "La Grée-Saint-Laurent",
+"slug": "la-gree-saint-laurent",
+"cp": [
+"56120"
+],
+"population": 304,
+"lon": -2.504,
+"lat": 48.0016,
+"km": 6,
+"pole": "josselin",
+"secteur": "ploermel"
+},
+{
+"nom": "La Roche-Bernard",
+"slug": "la-roche-bernard",
+"cp": [
+"56130"
+],
+"population": 746,
+"lon": -2.3027,
+"lat": 47.5195,
+"km": 0,
+"pole": "la-roche-bernard",
+"secteur": "questembert"
+},
+{
+"nom": "La Trinité-Porhoët",
+"slug": "la-trinite-porhoet",
+"cp": [
+"56490"
+],
+"population": 663,
+"lon": -2.5242,
+"lat": 48.0986,
+"km": 16,
+"pole": "josselin",
+"secteur": "ploermel"
+},
+{
+"nom": "La Trinité-sur-Mer",
+"slug": "la-trinite-sur-mer",
+"cp": [
+"56470"
+],
+"population": 1845,
+"lon": -3.0366,
+"lat": 47.5896,
+"km": 3,
+"pole": "carnac",
+"secteur": "auray"
+},
+{
+"nom": "La Trinité-Surzur",
+"slug": "la-trinite-surzur",
+"cp": [
+"56190"
+],
+"population": 1678,
+"lon": -2.5921,
+"lat": 47.605,
+"km": 10,
+"pole": "muzillac",
+"secteur": "questembert"
+},
+{
+"nom": "La Vraie-Croix",
+"slug": "la-vraie-croix",
+"cp": [
+"56250"
+],
+"population": 1495,
+"lon": -2.519,
+"lat": 47.69,
+"km": 7,
+"pole": "questembert",
+"secteur": "questembert"
+},
+{
+"nom": "Landaul",
+"slug": "landaul",
+"cp": [
+"56690"
+],
+"population": 2516,
+"lon": -3.0994,
+"lat": 47.7415,
+"km": 8,
+"pole": "pluvigner",
+"secteur": "auray"
+},
+{
+"nom": "Landévant",
+"slug": "landevant",
+"cp": [
+"56690"
+],
+"population": 4056,
+"lon": -3.1133,
+"lat": 47.7717,
+"km": 7,
+"pole": "pluvigner",
+"secteur": "auray"
+},
+{
+"nom": "Lanester",
+"slug": "lanester",
+"cp": [
+"56600"
+],
+"population": 23263,
+"lon": -3.3275,
+"lat": 47.769,
+"km": 4,
+"pole": "lorient",
+"secteur": "lorient"
+},
+{
+"nom": "Langoëlan",
+"slug": "langoelan",
+"cp": [
+"56160"
+],
+"population": 403,
+"lon": -3.2332,
+"lat": 48.121,
+"km": 6,
+"pole": "guemene-sur-scorff",
+"secteur": "pontivy"
+},
+{
+"nom": "Langonnet",
+"slug": "langonnet",
+"cp": [
+"56630"
+],
+"population": 1930,
+"lon": -3.4812,
+"lat": 48.1318,
+"km": 9,
+"pole": "gourin",
+"secteur": "pontivy"
+},
+{
+"nom": "Languidic",
+"slug": "languidic",
+"cp": [
+"56440"
+],
+"population": 8042,
+"lon": -3.1479,
+"lat": 47.837,
+"km": 10,
+"pole": "hennebont",
+"secteur": "lorient"
+},
+{
+"nom": "Lantillac",
+"slug": "lantillac",
+"cp": [
+"56120"
+],
+"population": 296,
+"lon": -2.6604,
+"lat": 47.9515,
+"km": 8,
+"pole": "josselin",
+"secteur": "ploermel"
+},
+{
+"nom": "Lanvaudan",
+"slug": "lanvaudan",
+"cp": [
+"56240"
+],
+"population": 808,
+"lon": -3.2443,
+"lat": 47.8928,
+"km": 8,
+"pole": "plouay",
+"secteur": "lorient"
+},
+{
+"nom": "Lanvénégen",
+"slug": "lanvenegen",
+"cp": [
+"56320"
+],
+"population": 1145,
+"lon": -3.5317,
+"lat": 48.0043,
+"km": 5,
+"pole": "le-faouet",
+"secteur": "pontivy"
+},
+{
+"nom": "Larmor-Baden",
+"slug": "larmor-baden",
+"cp": [
+"56870"
+],
+"population": 917,
+"lon": -2.9001,
+"lat": 47.5947,
+"km": 11,
+"pole": "auray",
+"secteur": "auray"
+},
+{
+"nom": "Larmor-Plage",
+"slug": "larmor-plage",
+"cp": [
+"56260"
+],
+"population": 8418,
+"lon": -3.3916,
+"lat": 47.7159,
+"km": 3,
+"pole": "port-louis",
+"secteur": "lorient"
+},
+{
+"nom": "Larré",
+"slug": "larre",
+"cp": [
+"56230"
+],
+"population": 1104,
+"lon": -2.4944,
+"lat": 47.716,
+"km": 7,
+"pole": "questembert",
+"secteur": "questembert"
+},
+{
+"nom": "Lauzach",
+"slug": "lauzach",
+"cp": [
+"56190"
+],
+"population": 1264,
+"lon": -2.5561,
+"lat": 47.6114,
+"km": 9,
+"pole": "muzillac",
+"secteur": "questembert"
+},
+{
+"nom": "Le Bono",
+"slug": "le-bono",
+"cp": [
+"56400"
+],
+"population": 2608,
+"lon": -2.9392,
+"lat": 47.637,
+"km": 5,
+"pole": "auray",
+"secteur": "auray"
+},
+{
+"nom": "Le Cours",
+"slug": "le-cours",
+"cp": [
+"56230"
+],
+"population": 697,
+"lon": -2.5081,
+"lat": 47.7491,
+"km": 7,
+"pole": "elven",
+"secteur": "vannes"
+},
+{
+"nom": "Le Croisty",
+"slug": "le-croisty",
+"cp": [
+"56540"
+],
+"population": 739,
+"lon": -3.3732,
+"lat": 48.0615,
+"km": 10,
+"pole": "le-faouet",
+"secteur": "pontivy"
+},
+{
+"nom": "Le Faouët",
+"slug": "le-faouet",
+"cp": [
+"56320"
+],
+"population": 2814,
+"lon": -3.5087,
+"lat": 48.0487,
+"km": 0,
+"pole": "le-faouet",
+"secteur": "pontivy"
+},
+{
+"nom": "Le Guerno",
+"slug": "le-guerno",
+"cp": [
+"56190"
+],
+"population": 989,
+"lon": -2.3997,
+"lat": 47.591,
+"km": 7,
+"pole": "muzillac",
+"secteur": "questembert"
+},
+{
+"nom": "Le Hézo",
+"slug": "le-hezo",
+"cp": [
+"56450"
+],
+"population": 930,
+"lon": -2.6909,
+"lat": 47.5808,
+"km": 8,
+"pole": "sarzeau",
+"secteur": "vannes"
+},
+{
+"nom": "Le Palais",
+"slug": "le-palais",
+"cp": [
+"56360"
+],
+"population": 2599,
+"lon": -3.1709,
+"lat": 47.3427,
+"km": 0,
+"pole": "le-palais",
+"secteur": "auray"
+},
+{
+"nom": "Le Saint",
+"slug": "le-saint",
+"cp": [
+"56110"
+],
+"population": 612,
+"lon": -3.565,
+"lat": 48.0969,
+"km": 5,
+"pole": "gourin",
+"secteur": "pontivy"
+},
+{
+"nom": "Le Sourn",
+"slug": "le-sourn",
+"cp": [
+"56300"
+],
+"population": 2121,
+"lon": -2.9948,
+"lat": 48.0384,
+"km": 4,
+"pole": "pontivy",
+"secteur": "pontivy"
+},
+{
+"nom": "Le Tour-du-Parc",
+"slug": "le-tour-du-parc",
+"cp": [
+"56370"
+],
+"population": 1343,
+"lon": -2.6541,
+"lat": 47.5294,
+"km": 7,
+"pole": "sarzeau",
+"secteur": "vannes"
+},
+{
+"nom": "Les Fougerêts",
+"slug": "les-fougerets",
+"cp": [
+"56200"
+],
+"population": 970,
+"lon": -2.1974,
+"lat": 47.7482,
+"km": 5,
+"pole": "la-gacilly",
+"secteur": "questembert"
+},
+{
+"nom": "Lignol",
+"slug": "lignol",
+"cp": [
+"56160"
+],
+"population": 861,
+"lon": -3.2717,
+"lat": 48.0273,
+"km": 7,
+"pole": "guemene-sur-scorff",
+"secteur": "pontivy"
+},
+{
+"nom": "Limerzel",
+"slug": "limerzel",
+"cp": [
+"56220"
+],
+"population": 1370,
+"lon": -2.362,
+"lat": 47.6361,
+"km": 6,
+"pole": "questembert",
+"secteur": "questembert"
+},
+{
+"nom": "Lizio",
+"slug": "lizio",
+"cp": [
+"56460"
+],
+"population": 840,
+"lon": -2.5202,
+"lat": 47.8644,
+"km": 10,
+"pole": "josselin",
+"secteur": "ploermel"
+},
+{
+"nom": "Locmalo",
+"slug": "locmalo",
+"cp": [
+"56160"
+],
+"population": 890,
+"lon": -3.1832,
+"lat": 48.0625,
+"km": 2,
+"pole": "guemene-sur-scorff",
+"secteur": "pontivy"
+},
+{
+"nom": "Locmaria",
+"slug": "locmaria",
+"cp": [
+"56360"
+],
+"population": 978,
+"lon": -3.1053,
+"lat": 47.3022,
+"km": 7,
+"pole": "le-palais",
+"secteur": "auray"
+},
+{
+"nom": "Locmaria-Grand-Champ",
+"slug": "locmaria-grand-champ",
+"cp": [
+"56390"
+],
+"population": 1855,
+"lon": -2.7902,
+"lat": 47.76,
+"km": 4,
+"pole": "grand-champ",
+"secteur": "vannes"
+},
+{
+"nom": "Locmariaquer",
+"slug": "locmariaquer",
+"cp": [
+"56740"
+],
+"population": 1577,
+"lon": -2.9628,
+"lat": 47.5777,
+"km": 9,
+"pole": "carnac",
+"secteur": "auray"
+},
+{
+"nom": "Locminé",
+"slug": "locmine",
+"cp": [
+"56500"
+],
+"population": 4773,
+"lon": -2.8375,
+"lat": 47.8801,
+"km": 0,
+"pole": "locmine",
+"secteur": "pontivy"
+},
+{
+"nom": "Locmiquélic",
+"slug": "locmiquelic",
+"cp": [
+"56570"
+],
+"population": 4093,
+"lon": -3.329,
+"lat": 47.731,
+"km": 3,
+"pole": "port-louis",
+"secteur": "lorient"
+},
+{
+"nom": "Locoal-Mendon",
+"slug": "locoal-mendon",
+"cp": [
+"56550"
+],
+"population": 3530,
+"lon": -3.1096,
+"lat": 47.702,
+"km": 5,
+"pole": "belz",
+"secteur": "auray"
+},
+{
+"nom": "Locqueltas",
+"slug": "locqueltas",
+"cp": [
+"56390"
+],
+"population": 2031,
+"lon": -2.7581,
+"lat": 47.7639,
+"km": 7,
+"pole": "grand-champ",
+"secteur": "vannes"
+},
+{
+"nom": "Lorient",
+"slug": "lorient",
+"cp": [
+"56100"
+],
+"population": 58329,
+"lon": -3.379,
+"lat": 47.7508,
+"km": 0,
+"pole": "lorient",
+"secteur": "lorient"
+},
+{
+"nom": "Loyat",
+"slug": "loyat",
+"cp": [
+"56800"
+],
+"population": 1750,
+"lon": -2.3843,
+"lat": 47.9924,
+"km": 8,
+"pole": "ploermel",
+"secteur": "ploermel"
+},
+{
+"nom": "Malansac",
+"slug": "malansac",
+"cp": [
+"56220"
+],
+"population": 2339,
+"lon": -2.2995,
+"lat": 47.6864,
+"km": 11,
+"pole": "allaire",
+"secteur": "questembert"
+},
+{
+"nom": "Malestroit",
+"slug": "malestroit",
+"cp": [
+"56140"
+],
+"population": 2558,
+"lon": -2.387,
+"lat": 47.8073,
+"km": 0,
+"pole": "malestroit",
+"secteur": "ploermel"
+},
+{
+"nom": "Malguénac",
+"slug": "malguenac",
+"cp": [
+"56300"
+],
+"population": 1857,
+"lon": -3.0565,
+"lat": 48.069,
+"km": 6,
+"pole": "pontivy",
+"secteur": "pontivy"
+},
+{
+"nom": "Marzan",
+"slug": "marzan",
+"cp": [
+"56130"
+],
+"population": 2684,
+"lon": -2.3535,
+"lat": 47.5414,
+"km": 5,
+"pole": "la-roche-bernard",
+"secteur": "questembert"
+},
+{
+"nom": "Mauron",
+"slug": "mauron",
+"cp": [
+"56430"
+],
+"population": 3163,
+"lon": -2.3049,
+"lat": 48.0827,
+"km": 0,
+"pole": "mauron",
+"secteur": "ploermel"
+},
+{
+"nom": "Melrand",
+"slug": "melrand",
+"cp": [
+"56310"
+],
+"population": 1598,
+"lon": -3.1001,
+"lat": 47.975,
+"km": 12,
+"pole": "baud",
+"secteur": "pontivy"
+},
+{
+"nom": "Ménéac",
+"slug": "meneac",
+"cp": [
+"56490"
+],
+"population": 1476,
+"lon": -2.4541,
+"lat": 48.1316,
+"km": 12,
+"pole": "mauron",
+"secteur": "ploermel"
+},
+{
+"nom": "Merlevenez",
+"slug": "merlevenez",
+"cp": [
+"56700"
+],
+"population": 3174,
+"lon": -3.2442,
+"lat": 47.7327,
+"km": 8,
+"pole": "port-louis",
+"secteur": "lorient"
+},
+{
+"nom": "Meslan",
+"slug": "meslan",
+"cp": [
+"56320"
+],
+"population": 1479,
+"lon": -3.4478,
+"lat": 47.9878,
+"km": 8,
+"pole": "le-faouet",
+"secteur": "pontivy"
+},
+{
+"nom": "Meucon",
+"slug": "meucon",
+"cp": [
+"56890"
+],
+"population": 2280,
+"lon": -2.7739,
+"lat": 47.724,
+"km": 7,
+"pole": "grand-champ",
+"secteur": "vannes"
+},
+{
+"nom": "Missiriac",
+"slug": "missiriac",
+"cp": [
+"56140"
+],
+"population": 1195,
+"lon": -2.3559,
+"lat": 47.8239,
+"km": 3,
+"pole": "malestroit",
+"secteur": "ploermel"
+},
+{
+"nom": "Mohon",
+"slug": "mohon",
+"cp": [
+"56490"
+],
+"population": 991,
+"lon": -2.4949,
+"lat": 48.0633,
+"km": 13,
+"pole": "josselin",
+"secteur": "ploermel"
+},
+{
+"nom": "Molac",
+"slug": "molac",
+"cp": [
+"56230"
+],
+"population": 1633,
+"lon": -2.4393,
+"lat": 47.736,
+"km": 8,
+"pole": "questembert",
+"secteur": "questembert"
+},
+{
+"nom": "Monteneuf",
+"slug": "monteneuf",
+"cp": [
+"56380"
+],
+"population": 763,
+"lon": -2.1929,
+"lat": 47.8784,
+"km": 6,
+"pole": "guer",
+"secteur": "ploermel"
+},
+{
+"nom": "Monterblanc",
+"slug": "monterblanc",
+"cp": [
+"56250"
+],
+"population": 3356,
+"lon": -2.6963,
+"lat": 47.7314,
+"km": 8,
+"pole": "elven",
+"secteur": "vannes"
+},
+{
+"nom": "Montertelot",
+"slug": "montertelot",
+"cp": [
+"56800"
+],
+"population": 375,
+"lon": -2.4124,
+"lat": 47.8859,
+"km": 4,
+"pole": "ploermel",
+"secteur": "ploermel"
+},
+{
+"nom": "Moréac",
+"slug": "moreac",
+"cp": [
+"56500"
+],
+"population": 3704,
+"lon": -2.8039,
+"lat": 47.933,
+"km": 6,
+"pole": "locmine",
+"secteur": "pontivy"
+},
+{
+"nom": "Moustoir-Ac",
+"slug": "moustoir-ac",
+"cp": [
+"56500"
+],
+"population": 1775,
+"lon": -2.8587,
+"lat": 47.843,
+"km": 4,
+"pole": "locmine",
+"secteur": "pontivy"
+},
+{
+"nom": "Muzillac",
+"slug": "muzillac",
+"cp": [
+"56190"
+],
+"population": 5089,
+"lon": -2.4736,
+"lat": 47.555,
+"km": 0,
+"pole": "muzillac",
+"secteur": "questembert"
+},
+{
+"nom": "Néant-sur-Yvel",
+"slug": "neant-sur-yvel",
+"cp": [
+"56430"
+],
+"population": 1045,
+"lon": -2.3331,
+"lat": 48.0225,
+"km": 7,
+"pole": "mauron",
+"secteur": "ploermel"
+},
+{
+"nom": "Neulliac",
+"slug": "neulliac",
+"cp": [
+"56300"
+],
+"population": 1482,
+"lon": -2.972,
+"lat": 48.1218,
+"km": 5,
+"pole": "pontivy",
+"secteur": "pontivy"
+},
+{
+"nom": "Nivillac",
+"slug": "nivillac",
+"cp": [
+"56130"
+],
+"population": 4951,
+"lon": -2.2495,
+"lat": 47.5406,
+"km": 5,
+"pole": "la-roche-bernard",
+"secteur": "questembert"
+},
+{
+"nom": "Nostang",
+"slug": "nostang",
+"cp": [
+"56690"
+],
+"population": 1676,
+"lon": -3.1748,
+"lat": 47.755,
+"km": 9,
+"pole": "hennebont",
+"secteur": "lorient"
+},
+{
+"nom": "Noyal-Muzillac",
+"slug": "noyal-muzillac",
+"cp": [
+"56190"
+],
+"population": 2548,
+"lon": -2.4595,
+"lat": 47.5996,
+"km": 5,
+"pole": "muzillac",
+"secteur": "questembert"
+},
+{
+"nom": "Noyal-Pontivy",
+"slug": "noyal-pontivy",
+"cp": [
+"56920"
+],
+"population": 3606,
+"lon": -2.8912,
+"lat": 48.0615,
+"km": 6,
+"pole": "pontivy",
+"secteur": "pontivy"
+},
+{
+"nom": "Péaule",
+"slug": "peaule",
+"cp": [
+"56130"
+],
+"population": 2929,
+"lon": -2.3355,
+"lat": 47.5829,
+"km": 7,
+"pole": "la-roche-bernard",
+"secteur": "questembert"
+},
+{
+"nom": "Peillac",
+"slug": "peillac",
+"cp": [
+"56220"
+],
+"population": 1873,
+"lon": -2.2188,
+"lat": 47.7153,
+"km": 8,
+"pole": "la-gacilly",
+"secteur": "questembert"
+},
+{
+"nom": "Pénestin",
+"slug": "penestin",
+"cp": [
+"56760"
+],
+"population": 2085,
+"lon": -2.4656,
+"lat": 47.473,
+"km": 9,
+"pole": "muzillac",
+"secteur": "questembert"
+},
+{
+"nom": "Persquen",
+"slug": "persquen",
+"cp": [
+"56160"
+],
+"population": 365,
+"lon": -3.2188,
+"lat": 48.015,
+"km": 6,
+"pole": "guemene-sur-scorff",
+"secteur": "pontivy"
+},
+{
+"nom": "Plaudren",
+"slug": "plaudren",
+"cp": [
+"56420"
+],
+"population": 1978,
+"lon": -2.6952,
+"lat": 47.7793,
+"km": 9,
+"pole": "elven",
+"secteur": "vannes"
+},
+{
+"nom": "Plescop",
+"slug": "plescop",
+"cp": [
+"56890"
+],
+"population": 6362,
+"lon": -2.8311,
+"lat": 47.6976,
+"km": 7,
+"pole": "vannes",
+"secteur": "vannes"
+},
+{
+"nom": "Pleucadeuc",
+"slug": "pleucadeuc",
+"cp": [
+"56140"
+],
+"population": 1866,
+"lon": -2.3862,
+"lat": 47.7693,
+"km": 4,
+"pole": "malestroit",
+"secteur": "ploermel"
+},
+{
+"nom": "Pleugriffet",
+"slug": "pleugriffet",
+"cp": [
+"56120"
+],
+"population": 1281,
+"lon": -2.6913,
+"lat": 47.9942,
+"km": 12,
+"pole": "josselin",
+"secteur": "ploermel"
+},
+{
+"nom": "Ploemel",
+"slug": "ploemel",
+"cp": [
+"56400"
+],
+"population": 3175,
+"lon": -3.0716,
+"lat": 47.6595,
+"km": 6,
+"pole": "carnac",
+"secteur": "auray"
+},
+{
+"nom": "Ploemeur",
+"slug": "ploemeur",
+"cp": [
+"56270"
+],
+"population": 18872,
+"lon": -3.4422,
+"lat": 47.7325,
+"km": 5,
+"pole": "lorient",
+"secteur": "lorient"
+},
+{
+"nom": "Ploërdut",
+"slug": "ploerdut",
+"cp": [
+"56160"
+],
+"population": 1255,
+"lon": -3.2882,
+"lat": 48.0926,
+"km": 7,
+"pole": "guemene-sur-scorff",
+"secteur": "pontivy"
+},
+{
+"nom": "Ploeren",
+"slug": "ploeren",
+"cp": [
+"56880"
+],
+"population": 6790,
+"lon": -2.8429,
+"lat": 47.6618,
+"km": 6,
+"pole": "vannes",
+"secteur": "vannes"
+},
+{
+"nom": "Ploërmel",
+"slug": "ploermel",
+"cp": [
+"56800"
+],
+"population": 10163,
+"lon": -2.3799,
+"lat": 47.9174,
+"km": 0,
+"pole": "ploermel",
+"secteur": "ploermel"
+},
+{
+"nom": "Plouay",
+"slug": "plouay",
+"cp": [
+"56240"
+],
+"population": 5755,
+"lon": -3.3373,
+"lat": 47.9271,
+"km": 0,
+"pole": "plouay",
+"secteur": "lorient"
+},
+{
+"nom": "Plougoumelen",
+"slug": "plougoumelen",
+"cp": [
+"56400"
+],
+"population": 2664,
+"lon": -2.8979,
+"lat": 47.6612,
+"km": 7,
+"pole": "auray",
+"secteur": "auray"
+},
+{
+"nom": "Plouharnel",
+"slug": "plouharnel",
+"cp": [
+"56340"
+],
+"population": 2285,
+"lon": -3.1224,
+"lat": 47.6003,
+"km": 4,
+"pole": "carnac",
+"secteur": "auray"
+},
+{
+"nom": "Plouhinec",
+"slug": "plouhinec",
+"cp": [
+"56680"
+],
+"population": 5400,
+"lon": -3.2332,
+"lat": 47.6924,
+"km": 6,
+"pole": "belz",
+"secteur": "auray"
+},
+{
+"nom": "Plouray",
+"slug": "plouray",
+"cp": [
+"56770"
+],
+"population": 1060,
+"lon": -3.3757,
+"lat": 48.1343,
+"km": 14,
+"pole": "le-faouet",
+"secteur": "pontivy"
+},
+{
+"nom": "Pluherlin",
+"slug": "pluherlin",
+"cp": [
+"56220"
+],
+"population": 1542,
+"lon": -2.3702,
+"lat": 47.7151,
+"km": 8,
+"pole": "questembert",
+"secteur": "questembert"
+},
+{
+"nom": "Plumelec",
+"slug": "plumelec",
+"cp": [
+"56420"
+],
+"population": 2754,
+"lon": -2.6235,
+"lat": 47.8258,
+"km": 11,
+"pole": "elven",
+"secteur": "vannes"
+},
+{
+"nom": "Pluméliau-Bieuzy",
+"slug": "plumeliau-bieuzy",
+"cp": [
+"56310",
+"56930"
+],
+"population": 4632,
+"lon": -2.9925,
+"lat": 47.9728,
+"km": 11,
+"pole": "baud",
+"secteur": "pontivy"
+},
+{
+"nom": "Plumelin",
+"slug": "plumelin",
+"cp": [
+"56500"
+],
+"population": 2885,
+"lon": -2.8875,
+"lat": 47.8823,
+"km": 4,
+"pole": "locmine",
+"secteur": "pontivy"
+},
+{
+"nom": "Plumergat",
+"slug": "plumergat",
+"cp": [
+"56400"
+],
+"population": 4207,
+"lon": -2.9229,
+"lat": 47.7278,
+"km": 7,
+"pole": "grand-champ",
+"secteur": "vannes"
+},
+{
+"nom": "Pluneret",
+"slug": "pluneret",
+"cp": [
+"56400"
+],
+"population": 6262,
+"lon": -2.9458,
+"lat": 47.6784,
+"km": 4,
+"pole": "auray",
+"secteur": "auray"
+},
+{
+"nom": "Pluvigner",
+"slug": "pluvigner",
+"cp": [
+"56330"
+],
+"population": 7682,
+"lon": -3.0159,
+"lat": 47.7827,
+"km": 0,
+"pole": "pluvigner",
+"secteur": "auray"
+},
+{
+"nom": "Pont-Scorff",
+"slug": "pont-scorff",
+"cp": [
+"56620"
+],
+"population": 4037,
+"lon": -3.4196,
+"lat": 47.8393,
+"km": 7,
+"pole": "guidel",
+"secteur": "lorient"
+},
+{
+"nom": "Pontivy",
+"slug": "pontivy",
+"cp": [
+"56300"
+],
+"population": 14640,
+"lon": -2.9706,
+"lat": 48.0732,
+"km": 0,
+"pole": "pontivy",
+"secteur": "pontivy"
+},
+{
+"nom": "Porcaro",
+"slug": "porcaro",
+"cp": [
+"56380"
+],
+"population": 743,
+"lon": -2.1936,
+"lat": 47.92,
+"km": 5,
+"pole": "guer",
+"secteur": "ploermel"
+},
+{
+"nom": "Port-Louis",
+"slug": "port-louis",
+"cp": [
+"56290"
+],
+"population": 2608,
+"lon": -3.3496,
+"lat": 47.7096,
+"km": 0,
+"pole": "port-louis",
+"secteur": "lorient"
+},
+{
+"nom": "Priziac",
+"slug": "priziac",
+"cp": [
+"56320"
+],
+"population": 1037,
+"lon": -3.4351,
+"lat": 48.0556,
+"km": 6,
+"pole": "le-faouet",
+"secteur": "pontivy"
+},
+{
+"nom": "Questembert",
+"slug": "questembert",
+"cp": [
+"56230"
+],
+"population": 8133,
+"lon": -2.4365,
+"lat": 47.6639,
+"km": 0,
+"pole": "questembert",
+"secteur": "questembert"
+},
+{
+"nom": "Quéven",
+"slug": "queven",
+"cp": [
+"56530"
+],
+"population": 8991,
+"lon": -3.4185,
+"lat": 47.7843,
+"km": 5,
+"pole": "lorient",
+"secteur": "lorient"
+},
+{
+"nom": "Quiberon",
+"slug": "quiberon",
+"cp": [
+"56170"
+],
+"population": 4876,
+"lon": -3.1227,
+"lat": 47.488,
+"km": 0,
+"pole": "quiberon",
+"secteur": "auray"
+},
+{
+"nom": "Quistinic",
+"slug": "quistinic",
+"cp": [
+"56310"
+],
+"population": 1444,
+"lon": -3.1274,
+"lat": 47.9092,
+"km": 8,
+"pole": "baud",
+"secteur": "pontivy"
+},
+{
+"nom": "Radenac",
+"slug": "radenac",
+"cp": [
+"56500"
+],
+"population": 1066,
+"lon": -2.7132,
+"lat": 47.9491,
+"km": 12,
+"pole": "locmine",
+"secteur": "pontivy"
+},
+{
+"nom": "Réguiny",
+"slug": "reguiny",
+"cp": [
+"56500"
+],
+"population": 1955,
+"lon": -2.7713,
+"lat": 47.9863,
+"km": 13,
+"pole": "locmine",
+"secteur": "pontivy"
+},
+{
+"nom": "Réminiac",
+"slug": "reminiac",
+"cp": [
+"56140"
+],
+"population": 438,
+"lon": -2.2527,
+"lat": 47.8636,
+"km": 10,
+"pole": "guer",
+"secteur": "ploermel"
+},
+{
+"nom": "Riantec",
+"slug": "riantec",
+"cp": [
+"56670"
+],
+"population": 5865,
+"lon": -3.3029,
+"lat": 47.7187,
+"km": 4,
+"pole": "port-louis",
+"secteur": "lorient"
+},
+{
+"nom": "Rieux",
+"slug": "rieux",
+"cp": [
+"56350"
+],
+"population": 2856,
+"lon": -2.1257,
+"lat": 47.6058,
+"km": 5,
+"pole": "allaire",
+"secteur": "questembert"
+},
+{
+"nom": "Rochefort-en-Terre",
+"slug": "rochefort-en-terre",
+"cp": [
+"56220"
+],
+"population": 647,
+"lon": -2.3444,
+"lat": 47.699,
+"km": 8,
+"pole": "questembert",
+"secteur": "questembert"
+},
+{
+"nom": "Rohan",
+"slug": "rohan",
+"cp": [
+"56580"
+],
+"population": 1526,
+"lon": -2.7428,
+"lat": 48.0895,
+"km": 17,
+"pole": "pontivy",
+"secteur": "pontivy"
+},
+{
+"nom": "Roudouallec",
+"slug": "roudouallec",
+"cp": [
+"56110"
+],
+"population": 722,
+"lon": -3.6943,
+"lat": 48.12,
+"km": 7,
+"pole": "gourin",
+"secteur": "pontivy"
+},
+{
+"nom": "Ruffiac",
+"slug": "ruffiac",
+"cp": [
+"56140"
+],
+"population": 1422,
+"lon": -2.2851,
+"lat": 47.814,
+"km": 8,
+"pole": "malestroit",
+"secteur": "ploermel"
+},
+{
+"nom": "Saint-Abraham",
+"slug": "saint-abraham",
+"cp": [
+"56140"
+],
+"population": 552,
+"lon": -2.4064,
+"lat": 47.8481,
+"km": 5,
+"pole": "malestroit",
+"secteur": "ploermel"
+},
+{
+"nom": "Saint-Aignan",
+"slug": "saint-aignan",
+"cp": [
+"56480"
+],
+"population": 637,
+"lon": -3.049,
+"lat": 48.1822,
+"km": 13,
+"pole": "pontivy",
+"secteur": "pontivy"
+},
+{
+"nom": "Saint-Allouestre",
+"slug": "saint-allouestre",
+"cp": [
+"56500"
+],
+"population": 675,
+"lon": -2.7362,
+"lat": 47.9084,
+"km": 8,
+"pole": "locmine",
+"secteur": "pontivy"
+},
+{
+"nom": "Saint-Armel",
+"slug": "saint-armel",
+"cp": [
+"56450"
+],
+"population": 903,
+"lon": -2.7114,
+"lat": 47.5633,
+"km": 5,
+"pole": "sarzeau",
+"secteur": "vannes"
+},
+{
+"nom": "Saint-Avé",
+"slug": "saint-ave",
+"cp": [
+"56890"
+],
+"population": 12470,
+"lon": -2.7418,
+"lat": 47.6987,
+"km": 4,
+"pole": "vannes",
+"secteur": "vannes"
+},
+{
+"nom": "Saint-Barthélemy",
+"slug": "saint-barthelemy",
+"cp": [
+"56150"
+],
+"population": 1197,
+"lon": -3.0406,
+"lat": 47.9269,
+"km": 6,
+"pole": "baud",
+"secteur": "pontivy"
+},
+{
+"nom": "Saint-Brieuc-de-Mauron",
+"slug": "saint-brieuc-de-mauron",
+"cp": [
+"56430"
+],
+"population": 308,
+"lon": -2.3612,
+"lat": 48.09,
+"km": 4,
+"pole": "mauron",
+"secteur": "ploermel"
+},
+{
+"nom": "Saint-Caradec-Trégomel",
+"slug": "saint-caradec-tregomel",
+"cp": [
+"56540"
+],
+"population": 467,
+"lon": -3.3514,
+"lat": 48.0325,
+"km": 11,
+"pole": "guemene-sur-scorff",
+"secteur": "pontivy"
+},
+{
+"nom": "Saint-Congard",
+"slug": "saint-congard",
+"cp": [
+"56140"
+],
+"population": 792,
+"lon": -2.3283,
+"lat": 47.7679,
+"km": 6,
+"pole": "malestroit",
+"secteur": "ploermel"
+},
+{
+"nom": "Saint-Dolay",
+"slug": "saint-dolay",
+"cp": [
+"56130"
+],
+"population": 2645,
+"lon": -2.1722,
+"lat": 47.5472,
+"km": 10,
+"pole": "allaire",
+"secteur": "questembert"
+},
+{
+"nom": "Saint-Gérand-Croixanvec",
+"slug": "saint-gerand-croixanvec",
+"cp": [
+"56920"
+],
+"population": 1312,
+"lon": -2.8814,
+"lat": 48.1155,
+"km": 8,
+"pole": "pontivy",
+"secteur": "pontivy"
+},
+{
+"nom": "Saint-Gildas-de-Rhuys",
+"slug": "saint-gildas-de-rhuys",
+"cp": [
+"56730"
+],
+"population": 2004,
+"lon": -2.8324,
+"lat": 47.5124,
+"km": 6,
+"pole": "sarzeau",
+"secteur": "vannes"
+},
+{
+"nom": "Saint-Gonnery",
+"slug": "saint-gonnery",
+"cp": [
+"56920"
+],
+"population": 1087,
+"lon": -2.8211,
+"lat": 48.1258,
+"km": 13,
+"pole": "pontivy",
+"secteur": "pontivy"
+},
+{
+"nom": "Saint-Gorgon",
+"slug": "saint-gorgon",
+"cp": [
+"56350"
+],
+"population": 443,
+"lon": -2.2382,
+"lat": 47.6421,
+"km": 5,
+"pole": "allaire",
+"secteur": "questembert"
+},
+{
+"nom": "Saint-Gravé",
+"slug": "saint-grave",
+"cp": [
+"56220"
+],
+"population": 763,
+"lon": -2.2886,
+"lat": 47.7228,
+"km": 12,
+"pole": "malestroit",
+"secteur": "ploermel"
+},
+{
+"nom": "Saint-Guyomard",
+"slug": "saint-guyomard",
+"cp": [
+"56460"
+],
+"population": 1468,
+"lon": -2.5023,
+"lat": 47.7794,
+"km": 9,
+"pole": "elven",
+"secteur": "vannes"
+},
+{
+"nom": "Saint-Jacut-les-Pins",
+"slug": "saint-jacut-les-pins",
+"cp": [
+"56220"
+],
+"population": 1745,
+"lon": -2.2123,
+"lat": 47.6779,
+"km": 5,
+"pole": "allaire",
+"secteur": "questembert"
+},
+{
+"nom": "Saint-Jean-Brévelay",
+"slug": "saint-jean-brevelay",
+"cp": [
+"56660"
+],
+"population": 2869,
+"lon": -2.7272,
+"lat": 47.8313,
+"km": 10,
+"pole": "locmine",
+"secteur": "pontivy"
+},
+{
+"nom": "Saint-Jean-la-Poterie",
+"slug": "saint-jean-la-poterie",
+"cp": [
+"56350"
+],
+"population": 1429,
+"lon": -2.1228,
+"lat": 47.6455,
+"km": 4,
+"pole": "allaire",
+"secteur": "questembert"
+},
+{
+"nom": "Saint-Laurent-sur-Oust",
+"slug": "saint-laurent-sur-oust",
+"cp": [
+"56140"
+],
+"population": 396,
+"lon": -2.3139,
+"lat": 47.7918,
+"km": 6,
+"pole": "malestroit",
+"secteur": "ploermel"
+},
+{
+"nom": "Saint-Léry",
+"slug": "saint-lery",
+"cp": [
+"56430"
+],
+"population": 210,
+"lon": -2.2637,
+"lat": 48.0912,
+"km": 3,
+"pole": "mauron",
+"secteur": "ploermel"
+},
+{
+"nom": "Saint-Malo-de-Beignon",
+"slug": "saint-malo-de-beignon",
+"cp": [
+"56380"
+],
+"population": 537,
+"lon": -2.1447,
+"lat": 47.9561,
+"km": 5,
+"pole": "guer",
+"secteur": "ploermel"
+},
+{
+"nom": "Saint-Malo-des-Trois-Fontaines",
+"slug": "saint-malo-des-trois-fontaines",
+"cp": [
+"56490"
+],
+"population": 545,
+"lon": -2.469,
+"lat": 48.017,
+"km": 9,
+"pole": "josselin",
+"secteur": "ploermel"
+},
+{
+"nom": "Saint-Marcel",
+"slug": "saint-marcel",
+"cp": [
+"56140"
+],
+"population": 1155,
+"lon": -2.4169,
+"lat": 47.8116,
+"km": 2,
+"pole": "malestroit",
+"secteur": "ploermel"
+},
+{
+"nom": "Saint-Martin-sur-Oust",
+"slug": "saint-martin-sur-oust",
+"cp": [
+"56200"
+],
+"population": 1312,
+"lon": -2.2645,
+"lat": 47.7627,
+"km": 9,
+"pole": "la-gacilly",
+"secteur": "questembert"
+},
+{
+"nom": "Saint-Nicolas-du-Tertre",
+"slug": "saint-nicolas-du-tertre",
+"cp": [
+"56910"
+],
+"population": 469,
+"lon": -2.2178,
+"lat": 47.7961,
+"km": 7,
+"pole": "la-gacilly",
+"secteur": "questembert"
+},
+{
+"nom": "Saint-Nolff",
+"slug": "saint-nolff",
+"cp": [
+"56250"
+],
+"population": 3990,
+"lon": -2.6659,
+"lat": 47.6986,
+"km": 7,
+"pole": "elven",
+"secteur": "vannes"
+},
+{
+"nom": "Saint-Perreux",
+"slug": "saint-perreux",
+"cp": [
+"56350"
+],
+"population": 1086,
+"lon": -2.1227,
+"lat": 47.6725,
+"km": 6,
+"pole": "allaire",
+"secteur": "questembert"
+},
+{
+"nom": "Saint-Philibert",
+"slug": "saint-philibert",
+"cp": [
+"56470"
+],
+"population": 1575,
+"lon": -3.0008,
+"lat": 47.5879,
+"km": 6,
+"pole": "carnac",
+"secteur": "auray"
+},
+{
+"nom": "Saint-Pierre-Quiberon",
+"slug": "saint-pierre-quiberon",
+"cp": [
+"56510"
+],
+"population": 2344,
+"lon": -3.1382,
+"lat": 47.5226,
+"km": 4,
+"pole": "quiberon",
+"secteur": "auray"
+},
+{
+"nom": "Saint-Servant",
+"slug": "saint-servant",
+"cp": [
+"56120"
+],
+"population": 806,
+"lon": -2.512,
+"lat": 47.8992,
+"km": 7,
+"pole": "josselin",
+"secteur": "ploermel"
+},
+{
+"nom": "Saint-Thuriau",
+"slug": "saint-thuriau",
+"cp": [
+"56300"
+],
+"population": 1885,
+"lon": -2.9435,
+"lat": 48.0172,
+"km": 7,
+"pole": "pontivy",
+"secteur": "pontivy"
+},
+{
+"nom": "Saint-Tugdual",
+"slug": "saint-tugdual",
+"cp": [
+"56540"
+],
+"population": 376,
+"lon": -3.367,
+"lat": 48.0961,
+"km": 12,
+"pole": "le-faouet",
+"secteur": "pontivy"
+},
+{
+"nom": "Saint-Vincent-sur-Oust",
+"slug": "saint-vincent-sur-oust",
+"cp": [
+"56350"
+],
+"population": 1679,
+"lon": -2.1484,
+"lat": 47.7024,
+"km": 7,
+"pole": "la-gacilly",
+"secteur": "questembert"
+},
+{
+"nom": "Sainte-Anne-d'Auray",
+"slug": "sainte-anne-d-auray",
+"cp": [
+"56400"
+],
+"population": 2889,
+"lon": -2.9529,
+"lat": 47.7004,
+"km": 5,
+"pole": "auray",
+"secteur": "auray"
+},
+{
+"nom": "Sainte-Brigitte",
+"slug": "sainte-brigitte",
+"cp": [
+"56480"
+],
+"population": 178,
+"lon": -3.1104,
+"lat": 48.177,
+"km": 14,
+"pole": "guemene-sur-scorff",
+"secteur": "pontivy"
+},
+{
+"nom": "Sainte-Hélène",
+"slug": "sainte-helene",
+"cp": [
+"56700"
+],
+"population": 1303,
+"lon": -3.1853,
+"lat": 47.7174,
+"km": 5,
+"pole": "belz",
+"secteur": "auray"
+},
+{
+"nom": "Sarzeau",
+"slug": "sarzeau",
+"cp": [
+"56370"
+],
+"population": 9212,
+"lon": -2.7513,
+"lat": 47.5239,
+"km": 0,
+"pole": "sarzeau",
+"secteur": "vannes"
+},
+{
+"nom": "Sauzon",
+"slug": "sauzon",
+"cp": [
+"56360"
+],
+"population": 1036,
+"lon": -3.2308,
+"lat": 47.354,
+"km": 5,
+"pole": "le-palais",
+"secteur": "auray"
+},
+{
+"nom": "Séglien",
+"slug": "seglien",
+"cp": [
+"56160"
+],
+"population": 673,
+"lon": -3.1517,
+"lat": 48.1025,
+"km": 6,
+"pole": "guemene-sur-scorff",
+"secteur": "pontivy"
+},
+{
+"nom": "Séné",
+"slug": "sene",
+"cp": [
+"56860"
+],
+"population": 9554,
+"lon": -2.7247,
+"lat": 47.6225,
+"km": 5,
+"pole": "vannes",
+"secteur": "vannes"
+},
+{
+"nom": "Sérent",
+"slug": "serent",
+"cp": [
+"56460"
+],
+"population": 3429,
+"lon": -2.4974,
+"lat": 47.8249,
+"km": 8,
+"pole": "malestroit",
+"secteur": "ploermel"
+},
+{
+"nom": "Silfiac",
+"slug": "silfiac",
+"cp": [
+"56480"
+],
+"population": 491,
+"lon": -3.173,
+"lat": 48.1449,
+"km": 9,
+"pole": "guemene-sur-scorff",
+"secteur": "pontivy"
+},
+{
+"nom": "Sulniac",
+"slug": "sulniac",
+"cp": [
+"56250"
+],
+"population": 3852,
+"lon": -2.5622,
+"lat": 47.6603,
+"km": 8,
+"pole": "elven",
+"secteur": "vannes"
+},
+{
+"nom": "Surzur",
+"slug": "surzur",
+"cp": [
+"56450"
+],
+"population": 5211,
+"lon": -2.6272,
+"lat": 47.5691,
+"km": 11,
+"pole": "sarzeau",
+"secteur": "vannes"
+},
+{
+"nom": "Taupont",
+"slug": "taupont",
+"cp": [
+"56800"
+],
+"population": 2428,
+"lon": -2.4427,
+"lat": 47.9626,
+"km": 7,
+"pole": "ploermel",
+"secteur": "ploermel"
+},
+{
+"nom": "Théhillac",
+"slug": "thehillac",
+"cp": [
+"56130"
+],
+"population": 611,
+"lon": -2.1184,
+"lat": 47.552,
+"km": 11,
+"pole": "allaire",
+"secteur": "questembert"
+},
+{
+"nom": "Theix-Noyalo",
+"slug": "theix-noyalo",
+"cp": [
+"56450"
+],
+"population": 8500,
+"lon": -2.6518,
+"lat": 47.6318,
+"km": 8,
+"pole": "vannes",
+"secteur": "vannes"
+},
+{
+"nom": "Tréal",
+"slug": "treal",
+"cp": [
+"56140"
+],
+"population": 699,
+"lon": -2.2292,
+"lat": 47.8329,
+"km": 10,
+"pole": "la-gacilly",
+"secteur": "questembert"
+},
+{
+"nom": "Trédion",
+"slug": "tredion",
+"cp": [
+"56250"
+],
+"population": 1400,
+"lon": -2.584,
+"lat": 47.783,
+"km": 6,
+"pole": "elven",
+"secteur": "vannes"
+},
+{
+"nom": "Treffléan",
+"slug": "trefflean",
+"cp": [
+"56250"
+],
+"population": 2572,
+"lon": -2.6221,
+"lat": 47.6783,
+"km": 6,
+"pole": "elven",
+"secteur": "vannes"
+},
+{
+"nom": "Tréhorenteuc",
+"slug": "trehorenteuc",
+"cp": [
+"56430"
+],
+"population": 111,
+"lon": -2.2953,
+"lat": 48.0042,
+"km": 9,
+"pole": "mauron",
+"secteur": "ploermel"
+},
+{
+"nom": "Val d'Oust",
+"slug": "val-d-oust",
+"cp": [
+"56460",
+"56800"
+],
+"population": 2807,
+"lon": -2.4317,
+"lat": 47.8708,
+"km": 6,
+"pole": "ploermel",
+"secteur": "ploermel"
+},
+{
+"nom": "Vannes",
+"slug": "vannes",
+"cp": [
+"56000"
+],
+"population": 55790,
+"lon": -2.7571,
+"lat": 47.6598,
+"km": 0,
+"pole": "vannes",
+"secteur": "vannes"
+}
+]

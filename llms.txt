@@ -1,0 +1,49 @@
+# SOS Serrurier Morbihan
+
+> SOS Serrurier est un service de dépannage et de travaux de serrurerie dans tout le Morbihan (56), en Bretagne : 249 communes, îles comprises, 7 jours sur 7. Téléphone : 06 75 89 83 05. WhatsApp : 06 75 89 83 05 (https://wa.me/33675898305). Devis gratuit, prix annoncé avant les travaux.
+
+- Nom : SOS Serrurier Morbihan.
+- Assurances : garantie décennale et responsabilité civile professionnelle.
+- Villes principales : Lorient, Vannes, Lanester, Ploemeur, Hennebont, Pontivy, Auray, Saint-Avé, Guidel, Ploërmel, Séné, Sarzeau, Quéven, Theix-Noyalo, Larmor-Plage, Questembert.
+- Le prix est donné par écrit avant de commencer, déplacement compris. Vous dites oui ou non.
+- Dernière mise à jour : 2026-12-24
+
+## Prestations
+
+- [Ouverture de porte](/ouverture-de-porte/): Porte claquée, clé oubliée ou perdue : on ouvre en abîmant le moins possible. Prix : devis gratuit, selon la porte, claquée ou verrouillée.
+- [Changement de serrure et de cylindre](/changement-de-serrure/): Clés perdues, déménagement, serrure fatiguée : le cylindre seul ou la serrure entière. Prix : devis gratuit, selon la serrure et le niveau de sécurité.
+- [Serrure bloquée et clé cassée](/serrure-bloquee/): Clé cassée, serrure grippée, porte qui a travaillé : on répare avant de remplacer. Prix : devis gratuit, selon la pièce à réparer ou à changer.
+- [Réparation après effraction](/apres-effraction/): Refermer tout de suite, réparer ensuite, et laisser une trace pour l'assurance. Prix : devis gratuit, selon l'état de la porte et du cadre.
+- [Porte blindée et blindage](/porte-blindee/): Renforcer la porte que vous avez, ou la remplacer par un bloc-porte certifié. Prix : devis gratuit, après une visite et une prise de mesures.
+- [Volets roulants et rideaux métalliques](/volet-roulant-rideau-metallique/): Volet qui ne remonte plus, rideau de magasin coincé : on débloque, puis on répare. Prix : devis gratuit, selon la panne et la taille du tablier.
+- [Portes de garage et portails](/porte-de-garage-portail/): Câble cassé, moteur muet, serrure de portail grippée : dépannage et réglage. Prix : devis gratuit, selon le mécanisme ou le moteur.
+
+## Pages utiles
+
+- [Urgence serrurerie](/urgence-serrurier/): les premiers gestes pour huit situations courantes
+- [Tarifs](/tarifs/): ce qui fait le prix et contenu obligatoire d'un devis
+- [L'entreprise](/notre-entreprise/): identité, assurances et engagements écrits
+- [Questions fréquentes](/faq/): prix, délais, assurance, serrures et clés
+- [Contact](/contact/): téléphone et demande de devis
+
+## Secteurs d'intervention
+
+- [Vannes et la presqu'île de Rhuys](/zones-intervention/vannes-presqu-ile-de-rhuys/): 33 communes, dont Vannes, Saint-Avé, Séné, Sarzeau
+- [Auray, Quiberon et Belle-Île](/zones-intervention/auray-quiberon-belle-ile/): 33 communes, dont Auray, Pluvigner, Brech, Pluneret
+- [Lorient, Hennebont et le pays de Plouay](/zones-intervention/lorient-hennebont-plouay/): 28 communes, dont Lorient, Lanester, Ploemeur, Hennebont
+- [Pontivy, Baud et le pays de Gourin](/zones-intervention/pontivy-baud-gourin/): 56 communes, dont Pontivy, Baud, Locminé, Pluméliau-Bieuzy
+- [Ploërmel, Josselin et Malestroit](/zones-intervention/ploermel-josselin-malestroit/): 55 communes, dont Ploërmel, Guer, Sérent, Mauron
+- [Questembert, La Gacilly et la Vilaine](/zones-intervention/questembert-la-gacilly-vilaine/): 44 communes, dont Questembert, Muzillac, Nivillac, La Gacilly
+
+## Conseils
+
+- [Porte claquée : que faire avant d'appeler un serrurier](/conseils/porte-claquee/): Les vérifications utiles quand la porte a claqué, ce qu'il ne faut pas tenter et ce qu'il faut dire au téléphone.
+- [Mesurer son cylindre de serrure en deux minutes](/conseils/mesurer-son-cylindre/): Où prendre les mesures d'un cylindre européen, comment lire 30 x 40 et pourquoi il ne doit pas dépasser de la porte.
+- [Clés perdues ou volées : les bons réflexes](/conseils/cles-perdues-ou-volees/): Quand changer le cylindre, qui prévenir, qui paie en location et comment limiter les doubles qui circulent.
+- [Après un cambriolage : quoi faire, dans quel ordre](/conseils/apres-un-cambriolage/): Le 17, la plainte, la fermeture provisoire, la déclaration à l'assurance et le délai de deux jours ouvrés.
+- [Serrurier : six réflexes contre les arnaques](/conseils/eviter-les-arnaques/): Devis écrit obligatoire, SIRET, prix d'appel, serrure changée pour rien : ce qu'il faut vérifier avant de laisser un serrurier commencer.
+
+## Optional
+
+- [Version complète](/llms-full.txt): tous les textes du site en Markdown
+- [Carte et liste des 249 communes](/zones-intervention/): une page par commune

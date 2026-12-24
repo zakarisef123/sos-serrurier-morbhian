@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -3 130 130" role="img" aria-label="SOS Serrurier Morbihan">
+  <path d="M30 70V41a35 35 0 0 1 70 0v29" fill="none" stroke="#17212B" stroke-width="12"/>
+  <path d="M46 35l15-8 1 33H42zM67 30l16-7 5 37H67z" fill="#CF2A1C"/>
+  <path d="M12 66h106l-8 30c-4 8-13 12-23 12H43c-10 0-19-4-23-12z" fill="#17212B"/>
+  <path d="M65 71a8.500 8.500 0 0 1 4.500 15.700l2.700 9.800H57.800l2.700-9.800A8.500 8.500 0 0 1 65 71z" fill="#fff"/>
+  <path d="M5 109c10-7.500 20-7.500 30 0s20 7.500 30 0 20-7.500 30 0 20 7.500 30 0" fill="none" stroke="#fff" stroke-width="14"/>
+  <path d="M5 109c10-7.500 20-7.500 30 0s20 7.500 30 0 20-7.500 30 0 20 7.500 30 0" fill="none" stroke="#17212B" stroke-width="6" stroke-linecap="round"/>
+  <path d="M20 120.500c7.500-5 15-5 22.500 0s15 5 22.500 0 15-5 22.500 0 15 5 22.500 0" fill="none" stroke="#3F7CA3" stroke-width="5" stroke-linecap="round"/>
+</svg>
