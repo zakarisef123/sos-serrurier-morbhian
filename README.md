@@ -22,7 +22,7 @@ puis Notifications > Email, et saisir l'adresse qui reçoit les demandes (jusqu'
 ## Référencement
 
 - `llms.txt`, `llms-full.txt` et `robots.txt` sont générés à partir des mêmes textes que les pages.
-- Les communes de moins de 1 000 habitants ont une page en `noindex` (réglage `SEUIL_INDEX` dans `build.py`).
+- Les 249 communes sont proposées à Google. Pour masquer les plus petites, changer `SEUIL_INDEX` dans `build.py`.
 
 ## À compléter par l'entreprise
 
