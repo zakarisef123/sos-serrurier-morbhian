@@ -39,7 +39,7 @@ button,input,select,textarea{font:inherit;color:inherit}button{cursor:pointer}
 /* navigation : barre en haut, trois actions en bas sur mobile */
 .marque{display:flex;align-items:center;gap:6px;text-decoration:none;flex:none}
 .marque__t{display:grid;font-family:var(--titre);font-weight:700;font-size:1.32rem;line-height:.95;letter-spacing:-.03em}
-.marque__t b{color:var(--rouge);font-weight:800;font-size:1.2em}.marque__t i{font-style:normal;font-weight:500;font-size:.68em;letter-spacing:0;color:var(--gris);margin-top:5px}
+.marque__t b{color:var(--rouge);font-weight:800}.marque__t span{white-space:nowrap}.marque__t i{font-style:normal;font-weight:500;font-size:.68em;letter-spacing:0;color:var(--gris);margin-top:5px}
 .haut{position:sticky;top:0;z-index:20;background:#fff;border-bottom:1px solid var(--trait)}
 .haut__g{display:flex;align-items:center;gap:20px;width:min(1360px,100% - 48px);margin-inline:auto;min-height:88px}.haut .marque img,.tiroir .marque img{width:80px;height:80px}
 .nav{display:flex;align-items:center;gap:2px;margin-inline:auto}.nav>a,.nav summary{display:flex;align-items:center;gap:6px;min-height:44px;padding:8px 12px;border-radius:var(--rb);text-decoration:none;font-weight:500;cursor:pointer;list-style:none;white-space:nowrap}
@@ -262,3 +262,5 @@ form .note{margin:0}
 @media(max-width:480px){.urgence__c{grid-template-columns:1fr}}
 @media(max-width:374px){.hero__f{flex-direction:column}.hero__f li+li{border:0;margin:0;padding:0}.gestes__o{grid-template-columns:1fr}.barre{padding-inline:8px;gap:6px}.barre a{font-size:.92rem;gap:6px}.ouvrir2 span{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important}html{scroll-behavior:auto}}
+
+@media(max-width:345px){.haut .marque img{width:50px;height:50px}}

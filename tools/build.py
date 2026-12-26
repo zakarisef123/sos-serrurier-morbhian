@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Génère le site SOS Serrurier (HTML statique, aucune dépendance) :  python3 tools/build.py
+"""Génère le site SOS France Dépannage (HTML statique, aucune dépendance) :  python3 tools/build.py
 
 Textes : tools/contenu.py. Communes : data/communes.json. Carte : assets/carte.json (tools/carte.py).
 L'adresse du site (balises canoniques, sitemap) vient de SITE_URL, ou de URL que Netlify fournit.
@@ -96,8 +96,8 @@ def video(nom, classe, eager=False):
             + f'<source src="{V(f"assets/video/{nom}-m.mp4")}" type="video/mp4" media="(max-width:700px)"><source src="{V(f"assets/video/{nom}.webm")}" type="video/webm"><source src="{V(f"assets/video/{nom}.mp4")}" type="video/mp4"></video>'
             + ("<script>matchMedia('(prefers-reduced-motion: reduce)').matches&&!matchMedia('(max-width:700px),(hover:none) and (pointer:coarse)').matches&&document.querySelector('.hero__v').removeAttribute('autoplay')</script>" if eager else ""))
 def marque(clair=False):
-    return (f'<a class="marque" href="/" aria-label="{MARQUE} Morbihan, accueil"><img src="{V("assets/logo-clair.svg" if clair else "assets/logo.svg")}" width="130" height="130" alt="">'
-            f'<span class="marque__t"><b>SOS</b><span>Serrurier</span><i>Morbihan</i></span></a>')
+    return (f'<a class="marque" href="/" aria-label="{MARQUE}, serrurier dans le Morbihan, accueil"><img src="{V("assets/logo-clair.svg" if clair else "assets/logo.svg")}" width="130" height="130" alt="">'
+            f'<span class="marque__t"><span><b>SOS</b> France</span><span>Dépannage</span><i>Serrurier, Morbihan</i></span></a>')
 
 def page(path, titre, desc, corps, *, ld=(), index=True, fil=(), nav="", wa="dans le Morbihan"):
     PAGES.append((path, index))
@@ -296,7 +296,7 @@ def b_form(h2="Décrivez votre besoin", commune="", service=""):
 {ul(["Devis gratuit et sans engagement", "Prix annoncé avant les travaux", "Réponse 7 jours sur 7"])}
 <p class="demande__u"><b>Vous êtes devant la porte ?</b> Appelez : c'est plus rapide. Une photo de la serrure à montrer ? Envoyez-la sur WhatsApp.</p><div class="actions">{appel()}{whatsapp()}</div></div>
 <form name="demande" method="POST" action="/merci/" enctype="multipart/form-data" data-netlify="true" netlify-honeypot="societe" aria-label="Demande d'intervention ou de devis">
-<input type="hidden" name="form-name" value="demande"><input type="hidden" name="subject" value="Nouvelle demande : {MARQUE} Morbihan"><p class="cache" aria-hidden="true"><label>Ne pas remplir <input name="societe" tabindex="-1" autocomplete="off"></label></p>
+<input type="hidden" name="form-name" value="demande"><input type="hidden" name="subject" value="Nouvelle demande serrurerie : {MARQUE} Morbihan"><p class="cache" aria-hidden="true"><label>Ne pas remplir <input name="societe" tabindex="-1" autocomplete="off"></label></p>
 <p class="note">Les champs marqués d'une étoile <b class="etoile">*</b> sont obligatoires.</p>
 <fieldset class="partie"><legend>Vos coordonnées</legend>
 <div class="champ"><label for="f-nom">Nom et prénom {OB}</label><input id="f-nom" name="nom" autocomplete="name" required></div>
@@ -427,7 +427,7 @@ def commune(c):
          (f"Le déplacement {a_(n)} est-il facturé ?", "S'il y a des frais de déplacement, ils vous sont annoncés au téléphone et figurent dans le prix donné avant les travaux."),
          FAQ[0][1][1], FAQ[3][1][0]]
     corps = entete(f"Serrurier {a_(n)}", f"Porte claquée, clé cassée, serrure à changer ou porte forcée : nous intervenons {a_(n)} ({cp}), 7 jours sur 7, avec un prix annoncé avant les travaux.", fil,
-        f'<div class="entete__c">{carte(commune=c["slug"], mini=True)}</div>', appel() + whatsapp() + devis(commune=n)) + b_bref(f"Quel serrurier appeler {a_(n)} ?", f"{MARQUE} dépanne {a_(n)} ({cp}) 7 jours sur 7, au {TEL_AFFICHE}. Ouverture de porte, serrures, dépannage après effraction, blindage, rideaux métalliques et coffres-forts : le devis est gratuit et le prix est annoncé avant les travaux.", [("Commune", f"{n}, {cp}"), ("Joignable", "7 jours sur 7"), ("Devis", "Gratuit et écrit"), ("Ouverture de porte", prix("ouverture-de-porte", True) if AVEC_PRIX else "Prix annoncé avant")]) + f"""
+        f'<div class="entete__c">{carte(commune=c["slug"], mini=True)}</div>', appel() + whatsapp() + devis(commune=n)) + b_bref(f"Quel serrurier appeler {a_(n)} ?", f"{MARQUE} intervient {a_(n)} ({cp}) 7 jours sur 7, au {TEL_AFFICHE}. Ouverture de porte, serrures, dépannage après effraction, blindage, rideaux métalliques et coffres-forts : le devis est gratuit et le prix est annoncé avant les travaux.", [("Commune", f"{n}, {cp}"), ("Joignable", "7 jours sur 7"), ("Devis", "Gratuit et écrit"), ("Ouverture de porte", prix("ouverture-de-porte", True) if AVEC_PRIX else "Prix annoncé avant")]) + f"""
 <section class="bloc"><div class="cadre texte2">{titre(f"Votre serrurier {a_(n)}")}<div class="prose"><p>{E(situ)}</p>{"".join(f"<p>{E(x)}</p>" for x in s["texte"])}<h3>Souvent rencontré dans le secteur {E(de_(s["court"]))}</h3>{ul(s["pannes"], i="wrench")}</div></div></section>""" \
         + b_gestes(f"Une urgence {a_(n)} ?") + b_services(f"Nos prestations {a_(n)}", commune=n) + b_confiance() + f"""
 <section class="bloc doux"><div class="cadre">{titre(f"Autour {de_(n)}")}<div class="villes">{"".join(f'<a href="/serrurier/{v["slug"]}/">{E(v["nom"])}</a>' for v in vois)}<a href="/zones-intervention/{s['slug']}/">Tout le secteur</a></div></div></section>""" + b_faq(q) + b_form(commune=n)
@@ -482,7 +482,7 @@ def simples():
 ROBOTS_IA = ["Googlebot", "Google-Extended", "Bingbot", "Applebot", "Applebot-Extended", "OAI-SearchBot", "ChatGPT-User", "GPTBot", "ClaudeBot", "Claude-User", "Claude-SearchBot",
              "PerplexityBot", "Perplexity-User", "MistralAI-User", "DuckAssistBot", "meta-externalagent", "Amazonbot", "CCBot"]
 def robots():
-    (ROOT / "robots.txt").write_text("# SOS Serrurier Morbihan (56) : serrurier dans les 249 communes du département, 7 jours sur 7.\n# Tout le site est ouvert aux moteurs de recherche et aux assistants IA.\n# Résumé pour les IA : /llms.txt, version complète : /llms-full.txt\n\nUser-agent: *\nAllow: /\nDisallow: /merci/\nDisallow: /tools/\nDisallow: /data/\n\n"
+    (ROOT / "robots.txt").write_text("# SOS France Dépannage Morbihan (56) : serrurier dans les 249 communes du département, 7 jours sur 7.\n# Tout le site est ouvert aux moteurs de recherche et aux assistants IA.\n# Résumé pour les IA : /llms.txt, version complète : /llms-full.txt\n\nUser-agent: *\nAllow: /\nDisallow: /merci/\nDisallow: /tools/\nDisallow: /data/\n\n"
         + "".join(f"User-agent: {b}\n" for b in ROBOTS_IA) + "Allow: /\nDisallow: /merci/\nDisallow: /tools/\nDisallow: /data/\n" + (f"\nSitemap: {SITE}/sitemap.xml\n" if SITE else ""))
 
 def llms():

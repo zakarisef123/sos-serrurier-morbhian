@@ -1,4 +1,4 @@
-/* SOS Serrurier : menu, premiers gestes, carte, formulaire. Aucun cookie, aucun service externe. */
+/* SOS France Dépannage : menu, premiers gestes, carte, formulaire. Aucun cookie, aucun service externe. */
 (() => {
   "use strict";
   const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)];

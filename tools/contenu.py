@@ -1,10 +1,10 @@
-"""Tous les textes du site SOS Serrurier. Modifier ici, puis relancer : python3 tools/build.py
+"""Tous les textes du site SOS France Dépannage. Modifier ici, puis relancer : python3 tools/build.py
 
 Apostrophes et espaces avant « : ; ? ! » sont mises en forme automatiquement par build.py.
 """
 
 # ------------------------------------------------------------------ entreprise
-MARQUE = "SOS Serrurier"
+MARQUE = "SOS France Dépannage"
 # Identité de l'entreprise : à remplir quand elle sera connue. Vide = rien ne s'affiche, et les mentions légales restent « à compléter ».
 SOCIETE = ""
 TEL_AFFICHE = "06 75 89 83 05"
