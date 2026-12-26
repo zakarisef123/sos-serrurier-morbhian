@@ -264,3 +264,11 @@ form .note{margin:0}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important}html{scroll-behavior:auto}}
 
 @media(max-width:345px){.haut .marque img{width:50px;height:50px}}
+.ici6{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px 28px;list-style:none;margin:0;padding:0}
+.ici6 a{display:block;text-decoration:none;color:inherit}.ici6 img{width:100%;aspect-ratio:16/10;object-fit:cover;border-radius:var(--r);margin-bottom:18px;display:block}
+.ici6 h3{font-size:clamp(1.25rem,1.8vw,1.5rem);margin-bottom:6px}.ici6 a:hover h3{text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:2px}.ici6 p{color:var(--gris);max-width:52ch}
+.ici6 .sans a{border-top:1px solid var(--trait);padding-top:22px}
+.lieux{display:flex;flex-wrap:wrap;gap:10px;list-style:none;margin:0;padding:0}.lieux li{background:#fff;border:1px solid var(--trait);border-radius:var(--r);padding:9px 14px}
+.texte2>div>.titre+.lieux{margin-top:28px}
+@media(max-width:700px){.ici6{grid-template-columns:minmax(0,1fr);gap:32px}.lieux{gap:8px}.lieux li{padding:7px 12px}}
+@media(max-width:560px){.hero__f li:first-child{display:none}.hero__f li:nth-child(2){border-left:0;padding-left:0;margin-left:0}}

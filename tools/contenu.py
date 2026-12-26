@@ -403,6 +403,29 @@ SECTEURS = [
   "pannes": ["Une clé différente pour chaque porte", "Maisons de vacances à sécuriser avant l'hiver", "Portes qui frottent sur un sol inégal"]},
 ]
 
+# ------------------------------------------------------------------ chaque commune, avec ses mots (voir local.py)
+LOCAL = {'pannes': {'epoque': ['Vieilles portes en bois qui frottent ou ne ferment plus', "Portes qui ne ferment qu'en un seul point", "Cylindres d'origine qui accrochent", 'Poignées à relever qui forcent'],
+  'immeuble': 'Portes de palier claquées', 'mer': "Serrures et verrous grippés par l'air salé", 'campagne': 'Garages, granges et ateliers mal fermés'},
+ 'cas': ['une porte claquée', 'une clé cassée', 'une serrure qui force', 'un trousseau perdu', 'un verrou bloqué'],
+ 'epoque': ["Le bois a bougé, le cadre n'est plus toujours d'équerre, et la serrure d'origine côtoie souvent un verrou ajouté plus tard. On essaie de garder la porte.",
+            "La porte d'entrée est souvent solide, mais elle ne ferme qu'en un seul point. Ajouter un verrou ou une serrure à trois points change beaucoup de choses.",
+            "Le cylindre a parfois l'âge de la maison. S'il accroche ou si la clé doit être secouée, mieux vaut le changer avant qu'elle casse dedans.",
+            'On y voit surtout des portes à plusieurs points, avec la poignée à relever. Quand elle force, un réglage à temps évite de casser le mécanisme.'],
+ 'aussi': ['de vieilles portes en bois qui ont bougé et des serrures à ménager.', "des portes solides, mais qui ne ferment qu'en un point.", "des cylindres d'origine qui commencent à accrocher.", 'des portes à relevage, qui demandent surtout un bon réglage.'],
+ 'immeuble': "Il y a aussi beaucoup d'appartements. Quand la porte du palier claque, on commence par les méthodes sans perçage. Pour la porte du hall, il faut passer par le syndic.",
+ 'mer': "Au bord de la mer, l'air salé grippe les cylindres et rouille les verrous. Et dans une maison fermée l'hiver, la serrure durcit : faites-la tourner quand vous passez."}
+# Accueil : un lieu et une phrase par secteur.
+ICI = {'vannes': 'Derrière les remparts, les vieilles portes en bois ont bougé. On cherche à les garder, pas à les percer.',
+ 'auray': "Près de la mer, l'air salé grippe les serrures. Un cylindre prévu pour ça tient plus longtemps.",
+ 'lorient': "Dans les immeubles d'après-guerre, la porte du palier ne ferme souvent qu'en un point. Elle se renforce bien.",
+ 'pontivy': "De la porte à deux battants du centre au cadenas de grange vers Gourin, ce n'est jamais deux fois la même serrure.",
+ 'ploermel': 'Dans une maison ancienne, la porte se répare avant de se remplacer. Et un bon verrou peut rester discret.',
+ 'questembert': "Trois portes, trois clés : c'est courant dans les maisons en pierre. On peut tout ouvrir avec une seule."}
+
+# L'artisan. À remplir : le bloc « Qui vient chez vous » apparaît tout seul sur l'accueil et la page de présentation.
+# "photo" est le nom d'une image de assets/img, déclarée dans data/images.json.
+ARTISAN = {"prenom": "", "commune": "", "depuis": "", "photo": "", "mot": ""}
+
 # ------------------------------------------------------------------ confiance
 TOUJOURS = [
     ("Le prix écrit avant de commencer", "Le serrurier regarde, explique ce qu'il va faire et vous remet un devis. Vous dites oui ou non."),
@@ -416,10 +439,10 @@ JAMAIS = ["Annoncer un petit prix au téléphone et un autre devant la porte.", 
           "Percer sans vous avoir expliqué pourquoi.", "Vous faire signer dans la précipitation.",
           "Envoyer quelqu'un sans vous dire qui vient."]
 ETAPES = [
-    ("Vous appelez", "Vous décrivez la porte et la situation. Nous vous disons quoi faire en attendant et quel délai nous pouvons tenir."),
-    ("Un serrurier se déplace", "Nous vous disons qui vient et vers quelle heure. S'il y a du retard, vous êtes prévenu."),
-    ("Il regarde et annonce le prix", "Vous savez ce qu'il va faire et combien cela coûte, par écrit, avant qu'il commence."),
-    ("Il ouvre, répare et vous remet les clés", "Vous essayez la porte avec lui. La facture est prête pour votre assurance."),
+    ('Vous appelez', 'Racontez-nous ce qui se passe, avec vos mots. On vous dit quoi faire en attendant et quand on peut venir.'),
+    ('On vient chez vous', 'On vous donne une heure. Si on a du retard, on vous prévient.'),
+    ('On regarde et on vous dit le prix', "Il est écrit sur le devis, avant de commencer. Si c'est non, on ne touche à rien."),
+    ('On ouvre, on répare, on vous rend les clés', 'Vous essayez la porte vous-même, et vous avez la facture pour votre assurance.'),
 ]
 
 # ------------------------------------------------------------------ questions
@@ -434,11 +457,11 @@ FAQ = [
     ("Répondez-vous le week-end ?", "Oui, 7 jours sur 7, soirée comprise."),
     ("Ma porte a claqué, que faire en vous attendant ?", "Vérifiez les autres entrées et les voisins qui ont un double. Ne forcez pas la porte. Si quelqu'un est en danger à l'intérieur, appelez les pompiers au 18 ou au 112."),
     ("Quels papiers faut-il présenter ?", "Une pièce d'identité et un justificatif de domicile. S'ils sont à l'intérieur, vous les montrez une fois la porte ouverte.")]),
- ("L'entreprise", [
-    ("Qui vient chez moi ?", "Un serrurier de notre entreprise. Nous vous disons à l'avance qui vient et vers quelle heure."),
+ ("Qui sommes-nous", [
+    ("Qui vient chez moi ?", "Nous, pas un sous-traitant trouvé au dernier moment. On vous dit à l'avance qui vient et vers quelle heure."),
     ("Êtes-vous assurés ?", "Oui : assurance décennale et responsabilité civile professionnelle. Demandez l'attestation avant les travaux, c'est votre droit et nous vous l'envoyons."),
-    ("Intervenez-vous dans tout le Morbihan ?", "Oui, dans les 249 communes du département. Pour les îles, le délai dépend des bateaux et de la météo : appelez-nous pour en convenir."),
-    ("Et s'il y a un souci après ?", f"Vous rappelez le {TEL_AFFICHE}. L'entreprise suit l'intervention jusqu'au bout.")]),
+    ("Vous venez jusque chez moi ?", "Oui, partout dans le Morbihan, au bourg comme dans les villages. Pour les îles, tout dépend du bateau et de la météo : appelez, on cale une date ensemble."),
+    ("Et s'il y a un souci après ?", f"Vous rappelez le {TEL_AFFICHE}. C'est nous qui répondons, et c'est nous qui revenons.")]),
  ("Assurance", [
     ("Mon assurance paie-t-elle l'ouverture de porte ?", "Certains contrats habitation ou cartes bancaires comprennent une assistance serrurerie. Appelez-les avant de nous faire venir : ils peuvent demander de passer par eux."),
     ("Quel délai pour déclarer un cambriolage ?", "Votre contrat le précise. Il ne peut pas être inférieur à deux jours ouvrés après la découverte du vol. Portez plainte avant."),

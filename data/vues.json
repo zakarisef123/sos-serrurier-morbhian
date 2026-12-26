@@ -1,0 +1,24 @@
+{
+ "secteurs": {
+  "vannes": "ici-vannes",
+  "auray": "ici-auray",
+  "lorient": "ici-lorient",
+  "questembert": "ici-questembert"
+ },
+ "communes": {
+  "vannes": "ici-vannes",
+  "auray": "ici-auray",
+  "lorient": "ici-lorient",
+  "rochefort-en-terre": "ici-questembert",
+  "belz": "ici-belz",
+  "bangor": "port-coton"
+ },
+ "alt": {
+  "ici-vannes": "Les remparts de Vannes et leurs jardins",
+  "ici-auray": "Les maisons du port de Saint-Goustan, à Auray",
+  "ici-lorient": "Le port de plaisance de Lorient, au pied des immeubles",
+  "ici-questembert": "La place de Rochefort-en-Terre et ses maisons en pierre",
+  "ici-belz": "La petite maison aux volets bleus de Saint-Cado, à Belz",
+  "port-coton": "Les aiguilles de Port-Coton, à Belle-Île-en-Mer"
+ }
+}
