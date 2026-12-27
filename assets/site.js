@@ -296,12 +296,38 @@
       for (const x of lot.slice(0, place)) try { photos.push(await reduire(x)); } catch { rate++; }
       reduit--; poser(); etat.textContent = rate ? "Une image n’a pas pu être lue. Essayez une photo au format JPEG." : lot.length > place ? "Trois photos au maximum : les autres n’ont pas été ajoutées." : "";
     });
+    const occupe = o => { const b = $("[type=submit]", f); b.disabled = o; b.textContent = o ? "Envoi en cours…" : "Envoyer ma demande"; };
+    /* Envoi : une copie chez Netlify, puis l'e-mail par FormSubmit. Le visiteur reste sur le site. */
+    const envoyer = async () => {
+      occupe(true);
+      const d = new FormData(f), v = n => String(d.get(n) || "").trim(), vers = atob(f.dataset.vers), jointes = photos.filter(Boolean);
+      const suite = (url, o) => fetch(url, { method: "POST", signal: AbortSignal.timeout?.(jointes.length ? 45000 : 20000), ...o });
+      const copie = suite("/", { body: d }).then(r => r.ok, () => false);
+      let mail = Promise.resolve(false);
+      if (!v("societe")) {
+        const m = {
+          _subject: v("subject") + (v("commune") ? ", " + v("commune") : ""), _template: "table", _captcha: "false", _url: f.dataset.page,
+          "Nom": v("nom"), "Téléphone": v("telephone"), email: v("email"), "Quand rappeler": v("rappel"), "Adresse": v("adresse"), "Commune": v("commune"), "Logement": v("logement"), "Statut": v("statut"),
+          "Besoin": v("prestation") ? f.elements.prestation.selectedOptions[0].textContent : "Pas précisé", "Délai": v("delai"), "Message": v("message"), "Dossier d'assurance": v("assurance") || "Non"
+        };
+        for (const k in m) if (!m[k]) delete m[k];
+        if (jointes.length) {   /* avec photos : envoi classique, le seul que FormSubmit documente pour les pièces jointes */
+          const p = new FormData(); for (const k in m) p.append(k, m[k]); jointes.forEach((x, i) => p.append("photo-" + (i + 1), x, `photo-${i + 1}.jpg`));
+          mail = suite("https://formsubmit.co/" + vers, { mode: "no-cors", body: p }).then(() => false, () => false);
+        } else mail = suite("https://formsubmit.co/ajax/" + vers, { headers: { "Content-Type": "application/json", Accept: "application/json" }, body: JSON.stringify(m) }).then(r => r.json()).then(j => String(j.success) === "true", () => false);
+      }
+      const [a, b] = await Promise.all([copie, mail]);
+      if (a || b) { location.assign("/merci/"); return; }
+      occupe(false); let x = $("#f-echec"); if (!x) { x = document.createElement("p"); x.id = "f-echec"; x.className = "err"; x.setAttribute("role", "alert"); $("[type=submit]", f).after(x); }
+      x.textContent = "L'envoi n'est pas passé. Réessayez dans un instant, ou appelez le 06 75 89 83 05.";
+    };
     f.addEventListener("submit", e => {
       if (reduit) { e.preventDefault(); etat.textContent = "Les photos se préparent encore. Renvoyez dans un instant."; return; }
       const faux = champs.filter(c => !verif(c));
       if (faux.length) { e.preventDefault(); faux[0].focus(); return; }
-      const b = $("[type=submit]", f); b.disabled = true; b.textContent = "Envoi en cours…";
+      if (!f.dataset.vers || !f.dataset.page.startsWith("http")) { occupe(true); return; }
+      e.preventDefault(); envoyer();
     });
-    addEventListener("pageshow", e => { if (e.persisted) { const b = $("[type=submit]", f); b.disabled = false; b.textContent = "Envoyer ma demande"; } });
+    addEventListener("pageshow", e => { if (e.persisted) { occupe(false); } });
   }
 })();

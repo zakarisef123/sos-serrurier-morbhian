@@ -16,8 +16,10 @@ Ne pas modifier les fichiers `index.html` à la main : ils sont réécrits par `
 
 `netlify.toml` lance `build.py`. Netlify fournit l'adresse du site (`URL`) : les balises canoniques, `sitemap.xml`,
 `robots.txt` et les liens de `llms.txt` prennent alors le vrai domaine. En local : `SITE_URL=https://exemple.fr python3 tools/build.py`.
-Le formulaire `demande` utilise Netlify Forms. Après la première mise en ligne : Netlify > Forms > activer la détection,
-puis Notifications > Email, et saisir l'adresse qui reçoit les demandes (jusqu'à 3 photos, réduites avant l'envoi).
+Le formulaire `demande` envoie chaque demande à deux endroits (`assets/site.js`) :
+- par e-mail avec FormSubmit, à l'adresse `MAIL_DEVIS` de `tools/build.py`. Au premier envoi, FormSubmit écrit à cette
+  adresse : il faut cliquer sur « Activate Form ». Changer d'adresse demande une nouvelle activation ;
+- dans Netlify > Forms, en copie de secours, photos comprises.
 
 ## Référencement
 
