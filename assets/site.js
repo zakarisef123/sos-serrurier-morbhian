@@ -319,7 +319,7 @@
       const [a, b] = await Promise.all([copie, mail]);
       if (a || b) { location.assign("/merci/"); return; }
       occupe(false); let x = $("#f-echec"); if (!x) { x = document.createElement("p"); x.id = "f-echec"; x.className = "err"; x.setAttribute("role", "alert"); $("[type=submit]", f).after(x); }
-      x.textContent = "L'envoi n'est pas passé. Réessayez dans un instant, ou appelez le 06 75 89 83 05.";
+      x.textContent = "L'envoi n'est pas passé. Réessayez dans un instant, ou appelez le 06 30 53 88 35.";
     };
     f.addEventListener("submit", e => {
       if (reduit) { e.preventDefault(); etat.textContent = "Les photos se préparent encore. Renvoyez dans un instant."; return; }
